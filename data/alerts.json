@@ -1,7 +1,97 @@
 {
- "updated": "2026-11-29T09:45:33.873Z",
+ "updated": "2026-11-29T10:05:30.475Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|4h|short_rally|545.4",
+   "sym": "BNB",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 545.385,
+   "entryLo": 542.85,
+   "entryHi": 547.92,
+   "trigger": null,
+   "sl": 553.4148121107761,
+   "tps": [
+    {
+     "p": 536.85,
+     "rr": 1.062914036126187
+    },
+    {
+     "p": 526.72,
+     "rr": 2.324462856976604
+    },
+    {
+     "p": 503.75,
+     "rr": 5.185052828835847
+    }
+   ],
+   "conf": 80,
+   "smcOk": 2,
+   "trail": {
+    "activation": 536.85,
+    "callback": 2,
+    "beAfterTp1": 545.385
+   },
+   "lev": 7,
+   "liq": 620.5702178571429,
+   "bt": {
+    "n": 12,
+    "winrate": 58.333333333333336,
+    "expR": 0.5073300286008245
+   },
+   "price": 542.69,
+   "at": "2026-11-29T10:05:30.180Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
+  {
+   "key": "BNB|1h|short_rally|543.9",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 543.885,
+   "entryLo": 542.85,
+   "entryHi": 544.92,
+   "trigger": null,
+   "sl": 565.2317422440271,
+   "tps": [
+    {
+     "p": 526.72,
+     "rr": 0.8041039613340885
+    },
+    {
+     "p": 503.75,
+     "rr": 1.8801463727435888
+    },
+    {
+     "p": 501.1915155119457,
+     "rr": 2
+    }
+   ],
+   "conf": 72,
+   "smcOk": 1,
+   "trail": {
+    "activation": 526.72,
+    "callback": 0.7,
+    "beAfterTp1": 543.885
+   },
+   "lev": 7,
+   "liq": 618.8634321428572,
+   "bt": {
+    "n": 22,
+    "winrate": 40.909090909090914,
+    "expR": 0.002754730343395159
+   },
+   "price": 542.69,
+   "at": "2026-11-29T10:05:29.707Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
   {
    "key": "SOL|1h|short_rally|70.74",
    "sym": "SOL",
