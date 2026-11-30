@@ -1,7 +1,97 @@
 {
- "updated": "2026-11-30T14:05:32.533Z",
+ "updated": "2026-11-30T14:10:35.000Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_rally|71.44",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 71.44,
+   "entryLo": 70.54,
+   "entryHi": 72.34,
+   "trigger": null,
+   "sl": 73.25022897321811,
+   "tps": [
+    {
+     "p": 69.12,
+     "rr": 1.2816058268450077
+    },
+    {
+     "p": 67.15,
+     "rr": 2.369865947053918
+    },
+    {
+     "p": 65.84,
+     "rr": 3.093531306177611
+    }
+   ],
+   "conf": 81,
+   "smcOk": 2,
+   "trail": {
+    "activation": 69.12,
+    "callback": 1.5,
+    "beAfterTp1": 71.44
+   },
+   "lev": 5,
+   "liq": 85.3708,
+   "bt": {
+    "n": 31,
+    "winrate": 48.38709677419355,
+    "expR": 0.08381499825872432
+   },
+   "price": 70.43,
+   "at": "2026-11-30T14:10:33.189Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "BTC|4h|short_rally|59060",
+   "sym": "BTC",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 59057.619702625845,
+   "entryLo": 58934.56,
+   "entryHi": 59180.67940525169,
+   "trigger": null,
+   "sl": 60878.2388105034,
+   "tps": [
+    {
+     "p": 57300.38,
+     "rr": 0.9651879929319259
+    },
+    {
+     "p": 55130,
+     "rr": 2.1572989570589534
+    },
+    {
+     "p": 53595.76237899319,
+     "rr": 3
+    }
+   ],
+   "conf": 73,
+   "smcOk": 1,
+   "trail": {
+    "activation": 57300.38,
+    "callback": 2.5,
+    "beAfterTp1": 59057.619702625845
+   },
+   "lev": 7,
+   "liq": 67199.13441877355,
+   "bt": {
+    "n": 12,
+    "winrate": 50,
+    "expR": 0.4044790518260175
+   },
+   "price": 58932.45,
+   "at": "2026-11-30T14:10:29.384Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "SOL|1h|short_rally|71.89",
    "sym": "SOL",
