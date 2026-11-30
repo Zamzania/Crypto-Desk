@@ -1,7 +1,52 @@
 {
- "updated": "2026-11-30T01:20:32.720Z",
+ "updated": "2026-11-30T02:20:37.517Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|long_pullback|70.45",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 70.45,
+   "entryLo": 69.64,
+   "entryHi": 71.26,
+   "trigger": null,
+   "sl": 69.06399743881424,
+   "tps": [
+    {
+     "p": 72.69,
+     "rr": 1.6161586296663226
+    },
+    {
+     "p": 73.56,
+     "rr": 2.243863097438515
+    },
+    {
+     "p": 75.06,
+     "rr": 3.3261121798043582
+    }
+   ],
+   "conf": 60,
+   "smcOk": 4,
+   "trail": {
+    "activation": 72.69,
+    "callback": 1.6,
+    "beAfterTp1": 70.45
+   },
+   "lev": 5,
+   "liq": 56.712250000000004,
+   "bt": {
+    "n": 10,
+    "winrate": 20,
+    "expR": -0.7036039527310944
+   },
+   "price": 71.38,
+   "at": "2026-11-30T02:20:35.502Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "XRP|1h|short_rally|0.9479",
    "sym": "XRP",
