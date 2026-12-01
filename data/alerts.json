@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-01T21:10:35.646Z",
+ "updated": "2026-12-01T22:05:35.230Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|long_pullback|71.72",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 71.725,
+   "entryLo": 70.54,
+   "entryHi": 72.91,
+   "trigger": null,
+   "sl": 70.0667071236248,
+   "tps": [
+    {
+     "p": 73.56,
+     "rr": 1.1065596591182771
+    },
+    {
+     "p": 75.65,
+     "rr": 2.3668919139178373
+    },
+    {
+     "p": 78.48,
+     "rr": 4.073466211086616
+    }
+   ],
+   "conf": 60,
+   "smcOk": 4,
+   "trail": {
+    "activation": 73.56,
+    "callback": 1.3,
+    "beAfterTp1": 71.725
+   },
+   "lev": 5,
+   "liq": 57.738625,
+   "bt": {
+    "n": 12,
+    "winrate": 25,
+    "expR": -0.5620281548494696
+   },
+   "price": 73.08,
+   "at": "2026-12-01T22:05:32.973Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "BNB|1h|long_breakout|569.7",
    "sym": "BNB",
