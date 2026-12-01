@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-01T20:50:34.492Z",
+ "updated": "2026-12-01T21:10:35.646Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|1h|long_breakout|569.7",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "long_breakout",
+   "name": "Long saat breakout",
+   "side": 1,
+   "entry": 569.7116475982561,
+   "entryLo": 569.7116475982561,
+   "entryHi": 569.7116475982561,
+   "trigger": 568.82,
+   "sl": 564.9563215065396,
+   "tps": [
+    {
+     "p": 575.71,
+     "rr": 1.261396649998944
+    },
+    {
+     "p": 582.71,
+     "rr": 2.7334302950087883
+    },
+    {
+     "p": 587.36,
+     "rr": 3.7112812163367517
+    }
+   ],
+   "conf": 61,
+   "smcOk": 2,
+   "trail": {
+    "activation": 575.71,
+    "callback": 1.2,
+    "beAfterTp1": 569.7116475982561
+   },
+   "lev": 7,
+   "liq": 491.17282760792517,
+   "bt": {
+    "n": 18,
+    "winrate": 55.55555555555556,
+    "expR": 0.2456475455514292
+   },
+   "price": 567.32,
+   "at": "2026-12-01T21:10:34.997Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
   {
    "key": "BNB|4h|short_breakdown|566.6",
    "sym": "BNB",
