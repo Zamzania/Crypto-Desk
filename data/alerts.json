@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-02T07:45:37.764Z",
+ "updated": "2026-12-02T08:00:48.489Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1day|short_rally|73.88",
+   "sym": "SOL",
+   "tf": "1day",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 73.88445512958589,
+   "entryLo": 73.39,
+   "entryHi": 74.37891025917176,
+   "trigger": null,
+   "sl": 77.34564103668706,
+   "tps": [
+    {
+     "p": 70.58,
+     "rr": 0.9547176078598608
+    },
+    {
+     "p": 67.92,
+     "rr": 1.7232403256204376
+    },
+    {
+     "p": 64.87,
+     "rr": 2.6044411862105727
+    }
+   ],
+   "conf": 69,
+   "smcOk": 3,
+   "trail": {
+    "activation": 70.58,
+    "callback": 5,
+    "beAfterTp1": 73.88445512958589
+   },
+   "lev": 6,
+   "liq": 85.82910870886896,
+   "bt": {
+    "n": 26,
+    "winrate": 42.30769230769231,
+    "expR": 0.03344248009811158
+   },
+   "price": 73.17,
+   "at": "2026-12-02T08:00:46.861Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "SOL|1h|long_pullback|71.75",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 71.75,
+   "entryLo": 70.54,
+   "entryHi": 72.96,
+   "trigger": null,
+   "sl": 70.09421312130264,
+   "tps": [
+    {
+     "p": 73.56,
+     "rr": 1.0931358517733691
+    },
+    {
+     "p": 78.48,
+     "rr": 4.064532752726392
+    },
+    {
+     "p": 80.02893439348678,
+     "rr": 5
+    }
+   ],
+   "conf": 65,
+   "smcOk": 4,
+   "trail": {
+    "activation": 73.56,
+    "callback": 1.2,
+    "beAfterTp1": 71.75
+   },
+   "lev": 6,
+   "liq": 60.15041666666667,
+   "bt": {
+    "n": 13,
+    "winrate": 23.076923076923077,
+    "expR": -0.4945101131565051
+   },
+   "price": 73.17,
+   "at": "2026-12-02T08:00:45.858Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "SOL|1h|short_rally|72.78",
    "sym": "SOL",
