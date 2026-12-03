@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-03T14:20:39.731Z",
+ "updated": "2026-12-03T14:30:46.662Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "XRP|4h|short_rally|0.8914",
+   "sym": "XRP",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.8913765919040411,
+   "entryLo": 0.8889,
+   "entryHi": 0.8938531838080821,
+   "trigger": null,
+   "sl": 0.9247063676161642,
+   "tps": [
+    {
+     "p": 0.86,
+     "rr": 0.9413982312706763
+    },
+    {
+     "p": 0.8247170404797948,
+     "rr": 2
+    },
+    {
+     "p": 0.7913872647676716,
+     "rr": 3
+    }
+   ],
+   "conf": 75,
+   "smcOk": 1,
+   "trail": {
+    "activation": 0.86,
+    "callback": 3.3,
+    "beAfterTp1": 0.8913765919040411
+   },
+   "lev": 5,
+   "liq": 1.0651950273253292,
+   "bt": {
+    "n": 24,
+    "winrate": 50,
+    "expR": 0.19277823884300013
+   },
+   "price": 0.8881,
+   "at": "2026-12-03T14:30:43.260Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
+  {
+   "key": "XRP|1h|short_rally|0.8905",
+   "sym": "XRP",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.890482310209502,
+   "entryLo": 0.8889,
+   "entryHi": 0.8920646204190039,
+   "trigger": null,
+   "sl": 0.9346292408380079,
+   "tps": [
+    {
+     "p": 0.8021884489524901,
+     "rr": 2
+    },
+    {
+     "p": 0.7580415183239841,
+     "rr": 3
+    },
+    {
+     "p": 0.7138945876954782,
+     "rr": 4
+    }
+   ],
+   "conf": 70,
+   "smcOk": 1,
+   "trail": {
+    "activation": 0.8021884489524901,
+    "callback": 2.1,
+    "beAfterTp1": 0.890482310209502
+   },
+   "lev": 5,
+   "liq": 1.0641263607003548,
+   "bt": {
+    "n": 28,
+    "winrate": 60.71428571428571,
+    "expR": 0.3183876704884325
+   },
+   "price": 0.8881,
+   "at": "2026-12-03T14:30:42.663Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
   {
    "key": "SOL|4h|short_breakdown|65.44",
    "sym": "SOL",
