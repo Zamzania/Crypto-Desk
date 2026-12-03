@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-03T22:15:37.723Z",
+ "updated": "2026-12-03T22:20:38.130Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1day|short_rally|71.14",
+   "sym": "SOL",
+   "tf": "1day",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 71.13876063053382,
+   "entryLo": 70.58,
+   "entryHi": 71.69752126106766,
+   "trigger": null,
+   "sl": 75.05008504427065,
+   "tps": [
+    {
+     "p": 67.92,
+     "rr": 0.8229336894759558
+    },
+    {
+     "p": 64.87,
+     "rr": 1.6027207072155742
+    },
+    {
+     "p": 60.13,
+     "rr": 2.8145864331453434
+    }
+   ],
+   "conf": 66,
+   "smcOk": 3,
+   "trail": {
+    "activation": 67.92,
+    "callback": 5,
+    "beAfterTp1": 71.13876063053382
+   },
+   "lev": 5,
+   "liq": 85.01081895348793,
+   "bt": {
+    "n": 26,
+    "winrate": 46.15384615384615,
+    "expR": 0.07343283170120295
+   },
+   "price": 70.38,
+   "at": "2026-12-03T22:20:36.794Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "SOL|1h|short_breakdown|69.42",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 69.42497947559298,
+   "entryLo": 69.42497947559298,
+   "entryHi": 69.42497947559298,
+   "trigger": 69.71,
+   "sl": 71.18882696652629,
+   "tps": [
+    {
+     "p": 65.84,
+     "rr": 2.0324770106377117
+    },
+    {
+     "p": 62.35,
+     "rr": 4.011106125648849
+    },
+    {
+     "p": 60.6057420209264,
+     "rr": 5
+    }
+   ],
+   "conf": 71,
+   "smcOk": 2,
+   "trail": {
+    "activation": 65.84,
+    "callback": 3.1,
+    "beAfterTp1": 69.42497947559298
+   },
+   "lev": 5,
+   "liq": 82.96285047333362,
+   "bt": {
+    "n": 18,
+    "winrate": 50,
+    "expR": 0.45337947348679464
+   },
+   "price": 70.38,
+   "at": "2026-12-03T22:20:36.131Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "SOL|4h|short_breakdown|69.25",
    "sym": "SOL",
