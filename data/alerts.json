@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-03T16:10:37.422Z",
+ "updated": "2026-12-03T16:25:30.655Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|4h|short_rally|68.99",
+   "sym": "SOL",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 68.99281192744398,
+   "entryLo": 68.74,
+   "entryHi": 69.24562385488797,
+   "trigger": null,
+   "sl": 70.7624954195519,
+   "tps": [
+    {
+     "p": 67.41,
+     "rr": 0.8944039623484626
+    },
+    {
+     "p": 65.84,
+     "rr": 1.7815682530261847
+    },
+    {
+     "p": 64.87,
+     "rr": 2.3296888657379
+    }
+   ],
+   "conf": 76,
+   "smcOk": 3,
+   "trail": {
+    "activation": 67.41,
+    "callback": 4.4,
+    "beAfterTp1": 68.99281192744398
+   },
+   "lev": 5,
+   "liq": 82.44641025329557,
+   "bt": {
+    "n": 24,
+    "winrate": 50,
+    "expR": 0.2039185241067191
+   },
+   "price": 68.68,
+   "at": "2026-12-03T16:25:29.473Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "XRP|4h|short_rally|0.8913",
+   "sym": "XRP",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.8913121287068136,
+   "entryLo": 0.8889,
+   "entryHi": 0.8937242574136273,
+   "trigger": null,
+   "sl": 0.9244485148272544,
+   "tps": [
+    {
+     "p": 0.86,
+     "rr": 0.9449470015530208
+    },
+    {
+     "p": 0.8250393564659321,
+     "rr": 2
+    },
+    {
+     "p": 0.7919029703454913,
+     "rr": 3
+    }
+   ],
+   "conf": 78,
+   "smcOk": 1,
+   "trail": {
+    "activation": 0.86,
+    "callback": 3.2,
+    "beAfterTp1": 0.8913121287068136
+   },
+   "lev": 5,
+   "liq": 1.0651179938046424,
+   "bt": {
+    "n": 24,
+    "winrate": 50,
+    "expR": 0.19277823869996216
+   },
+   "price": 0.8873,
+   "at": "2026-12-03T16:25:28.311Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
   {
    "key": "ETH|1h|short_rally|1622",
    "sym": "ETH",
