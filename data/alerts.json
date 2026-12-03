@@ -1,51 +1,51 @@
 {
- "updated": "2026-12-03T05:30:42.274Z",
+ "updated": "2026-12-03T05:35:33.421Z",
  "minConf": 60,
  "active": [
   {
-   "key": "ETH|1h|short_rally|1620",
-   "sym": "ETH",
-   "tf": "1h",
+   "key": "BNB|4h|short_rally|551.9",
+   "sym": "BNB",
+   "tf": "4h",
    "setup": "short_rally",
    "name": "Short di area resistance",
    "side": -1,
-   "entry": 1620.2245350867984,
-   "entryLo": 1618.21,
-   "entryHi": 1622.239070173597,
+   "entry": 551.894553037863,
+   "entryLo": 550.82,
+   "entryHi": 552.969106075726,
    "trigger": null,
-   "sl": 1648.0581403471936,
+   "sl": 570.2982121514519,
    "tps": [
     {
-     "p": 1538,
-     "rr": 2.95414605177996
+     "p": 526.72,
+     "rr": 1.3679102010357609
     },
     {
-     "p": 1536.7237193056128,
+     "p": 503.75,
+     "rr": 2.6160315587629004
+    },
+    {
+     "p": 496.68357569709633,
      "rr": 3
-    },
-    {
-     "p": 1508.8901140452176,
-     "rr": 4
     }
    ],
-   "conf": 78,
-   "smcOk": 1,
+   "conf": 73,
+   "smcOk": 2,
    "trail": {
-    "activation": 1538,
-    "callback": 1.5,
-    "beAfterTp1": 1620.2245350867984
+    "activation": 526.72,
+    "callback": 2.3,
+    "beAfterTp1": 551.894553037863
    },
-   "lev": 5,
-   "liq": 1936.168319428724,
+   "lev": 7,
+   "liq": 627.9771592780827,
    "bt": {
-    "n": 28,
-    "winrate": 57.14285714285714,
-    "expR": 0.2875580949806889
+    "n": 13,
+    "winrate": 61.53846153846154,
+    "expR": 0.6085901039755421
    },
-   "price": 1614.21,
-   "at": "2026-12-03T05:30:37.499Z",
+   "price": 549.81,
+   "at": "2026-12-03T05:35:32.917Z",
    "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
   },
   {
    "key": "SOL|1h|short_rally|71.2",
@@ -2603,6 +2603,52 @@
   }
  ],
  "history": [
+  {
+   "key": "ETH|1h|short_rally|1620",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1620.2245350867984,
+   "entryLo": 1618.21,
+   "entryHi": 1622.239070173597,
+   "trigger": null,
+   "sl": 1648.0581403471936,
+   "tps": [
+    {
+     "p": 1538,
+     "rr": 2.95414605177996
+    },
+    {
+     "p": 1536.7237193056128,
+     "rr": 3
+    },
+    {
+     "p": 1508.8901140452176,
+     "rr": 4
+    }
+   ],
+   "conf": 78,
+   "smcOk": 1,
+   "trail": {
+    "activation": 1538,
+    "callback": 1.5,
+    "beAfterTp1": 1620.2245350867984
+   },
+   "lev": 5,
+   "liq": 1936.168319428724,
+   "bt": {
+    "n": 28,
+    "winrate": 57.14285714285714,
+    "expR": 0.2875580949806889
+   },
+   "price": 1614.21,
+   "at": "2026-12-03T05:30:37.499Z",
+   "stage": "sl",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH",
+   "stageAt": "2026-12-03T05:35:27.758Z"
+  },
   {
    "key": "BNB|4h|short_rally|569.4",
    "sym": "BNB",
@@ -5312,52 +5358,6 @@
    "stage": "tp2",
    "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL",
    "stageAt": "2026-12-01T22:45:31.369Z"
-  },
-  {
-   "key": "BNB|1h|long_breakout|569.7",
-   "sym": "BNB",
-   "tf": "1h",
-   "setup": "long_breakout",
-   "name": "Long saat breakout",
-   "side": 1,
-   "entry": 569.7116475982561,
-   "entryLo": 569.7116475982561,
-   "entryHi": 569.7116475982561,
-   "trigger": 568.82,
-   "sl": 564.9563215065396,
-   "tps": [
-    {
-     "p": 575.71,
-     "rr": 1.261396649998944
-    },
-    {
-     "p": 582.71,
-     "rr": 2.7334302950087883
-    },
-    {
-     "p": 587.36,
-     "rr": 3.7112812163367517
-    }
-   ],
-   "conf": 61,
-   "smcOk": 2,
-   "trail": {
-    "activation": 575.71,
-    "callback": 1.2,
-    "beAfterTp1": 569.7116475982561
-   },
-   "lev": 7,
-   "liq": 491.17282760792517,
-   "bt": {
-    "n": 18,
-    "winrate": 55.55555555555556,
-    "expR": 0.2456475455514292
-   },
-   "price": 567.32,
-   "at": "2026-12-01T21:10:34.997Z",
-   "stage": "sl",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB",
-   "stageAt": "2026-12-01T22:40:36.345Z"
   }
  ]
 }
