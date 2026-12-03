@@ -1,52 +1,7 @@
 {
- "updated": "2026-12-03T21:30:53.967Z",
+ "updated": "2026-12-03T21:35:35.216Z",
  "minConf": 60,
  "active": [
-  {
-   "key": "ETH|1h|short_rally|1674",
-   "sym": "ETH",
-   "tf": "1h",
-   "setup": "short_rally",
-   "name": "Short di area resistance",
-   "side": -1,
-   "entry": 1673.5349999999999,
-   "entryLo": 1648.35,
-   "entryHi": 1698.72,
-   "trigger": null,
-   "sl": 1722.740649103236,
-   "tps": [
-    {
-     "p": 1625.28,
-     "rr": 0.9806800820523338
-    },
-    {
-     "p": 1608.86,
-     "rr": 1.3143816041184293
-    },
-    {
-     "p": 1480,
-     "rr": 3.9331866061547767
-    }
-   ],
-   "conf": 75,
-   "smcOk": 2,
-   "trail": {
-    "activation": 1625.28,
-    "callback": 2.9,
-    "beAfterTp1": 1673.5349999999999
-   },
-   "lev": 5,
-   "liq": 1999.874325,
-   "bt": {
-    "n": 29,
-    "winrate": 55.172413793103445,
-    "expR": 0.2408579579642378
-   },
-   "price": 1644.17,
-   "at": "2026-12-03T21:30:50.272Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
-  },
   {
    "key": "BNB|4h|short_rally|528.5",
    "sym": "BNB",
@@ -1368,6 +1323,52 @@
   }
  ],
  "history": [
+  {
+   "key": "ETH|1h|short_rally|1674",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1673.5349999999999,
+   "entryLo": 1648.35,
+   "entryHi": 1698.72,
+   "trigger": null,
+   "sl": 1722.740649103236,
+   "tps": [
+    {
+     "p": 1625.28,
+     "rr": 0.9806800820523338
+    },
+    {
+     "p": 1608.86,
+     "rr": 1.3143816041184293
+    },
+    {
+     "p": 1480,
+     "rr": 3.9331866061547767
+    }
+   ],
+   "conf": 75,
+   "smcOk": 2,
+   "trail": {
+    "activation": 1625.28,
+    "callback": 2.9,
+    "beAfterTp1": 1673.5349999999999
+   },
+   "lev": 5,
+   "liq": 1999.874325,
+   "bt": {
+    "n": 29,
+    "winrate": 55.172413793103445,
+    "expR": 0.2408579579642378
+   },
+   "price": 1644.17,
+   "at": "2026-12-03T21:30:50.272Z",
+   "stage": "tp2",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH",
+   "stageAt": "2026-12-03T21:35:29.410Z"
+  },
   {
    "key": "XRP|4h|short_breakdown|0.8552",
    "sym": "XRP",
@@ -4081,52 +4082,6 @@
    "stage": "tp2",
    "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC",
    "stageAt": "2026-12-03T09:55:24.436Z"
-  },
-  {
-   "key": "BTC|4h|short_rally|57590",
-   "sym": "BTC",
-   "tf": "4h",
-   "setup": "short_rally",
-   "name": "Short di area resistance",
-   "side": -1,
-   "entry": 57586.69,
-   "entryLo": 57300.38,
-   "entryHi": 57873,
-   "trigger": null,
-   "sl": 59473.27576126784,
-   "tps": [
-    {
-     "p": 55130,
-     "rr": 1.3021883502126292
-    },
-    {
-     "p": 53813.51847746433,
-     "rr": 2
-    },
-    {
-     "p": 51926.93271619649,
-     "rr": 3
-    }
-   ],
-   "conf": 70,
-   "smcOk": 1,
-   "trail": {
-    "activation": 55130,
-    "callback": 2.8,
-    "beAfterTp1": 57586.69
-   },
-   "lev": 6,
-   "liq": 66896.53821666668,
-   "bt": {
-    "n": 12,
-    "winrate": 50,
-    "expR": 0.43036292546885474
-   },
-   "price": 57190.06,
-   "at": "2026-12-03T05:50:31.883Z",
-   "stage": "tp2",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC",
-   "stageAt": "2026-12-03T09:50:31.710Z"
   }
  ]
 }
