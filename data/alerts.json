@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-03T22:55:31.990Z",
+ "updated": "2026-12-03T23:05:31.534Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "XRP|4h|short_rally|0.863",
+   "sym": "XRP",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.8630277802277555,
+   "entryLo": 0.86,
+   "entryHi": 0.866055560455511,
+   "trigger": null,
+   "sl": 0.9051111209110221,
+   "tps": [
+    {
+     "p": 0.7788610988612223,
+     "rr": 2
+    },
+    {
+     "p": 0.7367777581779558,
+     "rr": 3
+    },
+    {
+     "p": 0.6946944174946892,
+     "rr": 4
+    }
+   ],
+   "conf": 70,
+   "smcOk": 1,
+   "trail": {
+    "activation": 0.7788610988612223,
+    "callback": 4.2,
+    "beAfterTp1": 0.8630277802277555
+   },
+   "lev": 5,
+   "liq": 1.031318197372168,
+   "bt": {
+    "n": 24,
+    "winrate": 50,
+    "expR": 0.19277823883649844
+   },
+   "price": 0.8587,
+   "at": "2026-12-03T23:05:28.489Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
   {
    "key": "SOL|4h|short_rally|70",
    "sym": "SOL",
