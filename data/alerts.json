@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-03T00:20:33.744Z",
+ "updated": "2026-12-03T00:25:33.321Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_rally|71.97",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 71.975,
+   "entryLo": 70.99,
+   "entryHi": 72.96,
+   "trigger": null,
+   "sl": 74.4147503738771,
+   "tps": [
+    {
+     "p": 69.12,
+     "rr": 1.1702016856187614
+    },
+    {
+     "p": 67.15,
+     "rr": 1.9776613425956324
+    },
+    {
+     "p": 67.09549925224579,
+     "rr": 2
+    }
+   ],
+   "conf": 72,
+   "smcOk": 4,
+   "trail": {
+    "activation": 69.12,
+    "callback": 1.4,
+    "beAfterTp1": 71.975
+   },
+   "lev": 6,
+   "liq": 83.61095833333334,
+   "bt": {
+    "n": 30,
+    "winrate": 46.666666666666664,
+    "expR": 0.03570957763578229
+   },
+   "price": 70.79,
+   "at": "2026-12-03T00:25:30.679Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "BTC|1day|short_breakdown|58610",
+   "sym": "BTC",
+   "tf": "1day",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 58614.10380884363,
+   "entryLo": 58614.10380884363,
+   "entryHi": 58614.10380884363,
+   "trigger": 59130.91,
+   "sl": 61198.1347646255,
+   "tps": [
+    {
+     "p": 55130,
+     "rr": 1.34832123471579
+    },
+    {
+     "p": 53446.041897279894,
+     "rr": 2
+    },
+    {
+     "p": 50862.010941498025,
+     "rr": 3
+    }
+   ],
+   "conf": 62,
+   "smcOk": 1,
+   "trail": {
+    "activation": 55130,
+    "callback": 5,
+    "beAfterTp1": 58614.10380884363
+   },
+   "lev": 7,
+   "liq": 66694.4766910628,
+   "bt": {
+    "n": 15,
+    "winrate": 40,
+    "expR": 0.11696149566008525
+   },
+   "price": 59200.71,
+   "at": "2026-12-03T00:25:26.087Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "BTC|1day|short_breakdown|58620",
    "sym": "BTC",
