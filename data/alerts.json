@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-04T00:05:32.765Z",
+ "updated": "2026-12-04T00:31:09.453Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "XRP|1day|short_breakdown|0.8497",
+   "sym": "XRP",
+   "tf": "1day",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 0.8497275018951335,
+   "entryLo": 0.8497275018951335,
+   "entryHi": 0.8497275018951335,
+   "trigger": 0.86,
+   "sl": 0.901089992419466,
+   "tps": [
+    {
+     "p": 0.7470025208464685,
+     "rr": 2
+    },
+    {
+     "p": 0.695640030322136,
+     "rr": 3
+    },
+    {
+     "p": 0.6442775397978034,
+     "rr": 4
+    }
+   ],
+   "conf": 75,
+   "smcOk": 2,
+   "trail": {
+    "activation": 0.7470025208464685,
+    "callback": 5,
+    "beAfterTp1": 0.8497275018951335
+   },
+   "lev": 5,
+   "liq": 1.0154243647646846,
+   "bt": {
+    "n": 22,
+    "winrate": 36.36363636363637,
+    "expR": 0.1730264863715307
+   },
+   "price": 0.8612,
+   "at": "2026-12-04T00:31:07.226Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
   {
    "key": "SOL|1h|short_rally|69.27",
    "sym": "SOL",
