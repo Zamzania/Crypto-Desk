@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-04T06:10:37.169Z",
+ "updated": "2026-12-04T06:15:35.050Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "ETH|1h|short_rally|1568",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1567.6270279967312,
+   "entryLo": 1564.19,
+   "entryHi": 1571.0640559934623,
+   "trigger": null,
+   "sl": 1622.6081119869243,
+   "tps": [
+    {
+     "p": 1480,
+     "rr": 1.5937668310133897
+    },
+    {
+     "p": 1457.6648600163448,
+     "rr": 2
+    },
+    {
+     "p": 1402.6837760261517,
+     "rr": 3
+    }
+   ],
+   "conf": 83,
+   "smcOk": 2,
+   "trail": {
+    "activation": 1480,
+    "callback": 2.6,
+    "beAfterTp1": 1567.6270279967312
+   },
+   "lev": 5,
+   "liq": 1873.3142984560939,
+   "bt": {
+    "n": 30,
+    "winrate": 56.666666666666664,
+    "expR": 0.304917843450388
+   },
+   "price": 1561.15,
+   "at": "2026-12-04T06:15:29.683Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "XRP|1h|short_rally|0.8377",
    "sym": "XRP",
