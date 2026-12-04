@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-04T12:55:33.982Z",
+ "updated": "2026-12-04T13:05:33.304Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|4h|short_rally|66.12",
+   "sym": "SOL",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 66.11765514593733,
+   "entryLo": 65.84,
+   "entryHi": 66.39531029187468,
+   "trigger": null,
+   "sl": 68.06124116749872,
+   "tps": [
+    {
+     "p": 62.35,
+     "rr": 1.9385070195712628
+    },
+    {
+     "p": 62.23048310281456,
+     "rr": 2
+    },
+    {
+     "p": 60.28689708125317,
+     "rr": 3
+    }
+   ],
+   "conf": 70,
+   "smcOk": 1,
+   "trail": {
+    "activation": 62.35,
+    "callback": 5,
+    "beAfterTp1": 66.11765514593733
+   },
+   "lev": 4,
+   "liq": 82.316480656692,
+   "bt": {
+    "n": 24,
+    "winrate": 50,
+    "expR": 0.10141689697399818
+   },
+   "price": 65.75,
+   "at": "2026-12-04T13:05:31.431Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "SOL|1h|short_rally|66.04",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 66.03999999999999,
+   "entryLo": 65.84,
+   "entryHi": 66.24,
+   "trigger": null,
+   "sl": 67.16673384753464,
+   "tps": [
+    {
+     "p": 64.87,
+     "rr": 1.0383996207800128
+    },
+    {
+     "p": 62.35,
+     "rr": 3.274952650152375
+    },
+    {
+     "p": 61.533064609861384,
+     "rr": 4
+    }
+   ],
+   "conf": 90,
+   "smcOk": 2,
+   "trail": {
+    "activation": 64.87,
+    "callback": 2.8,
+    "beAfterTp1": 66.03999999999999
+   },
+   "lev": 4,
+   "liq": 82.21979999999999,
+   "bt": {
+    "n": 32,
+    "winrate": 46.875,
+    "expR": 0.11323109180701257
+   },
+   "price": 65.75,
+   "at": "2026-12-04T13:05:30.860Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "BTC|1h|short_rally|51300",
    "sym": "BTC",
