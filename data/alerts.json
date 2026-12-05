@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-05T13:40:36.577Z",
+ "updated": "2026-12-05T13:50:32.668Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BTC|1h|short_breakdown|41690",
+   "sym": "BTC",
+   "tf": "1h",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 41694.76361971028,
+   "entryLo": 41694.76361971028,
+   "entryHi": 41694.76361971028,
+   "trigger": 42000,
+   "sl": 43220.945521158894,
+   "tps": [
+    {
+     "p": 38642.39981681304,
+     "rr": 2
+    },
+    {
+     "p": 37116.217915364425,
+     "rr": 3
+    },
+    {
+     "p": 35590.03601391581,
+     "rr": 4
+    }
+   ],
+   "conf": 75,
+   "smcOk": 1,
+   "trail": {
+    "activation": 38642.39981681304,
+    "callback": 5,
+    "beAfterTp1": 41694.76361971028
+   },
+   "lev": 3,
+   "liq": 55384.54434151515,
+   "bt": {
+    "n": 22,
+    "winrate": 40.909090909090914,
+    "expR": 0.16485524515269243
+   },
+   "price": 42141.61,
+   "at": "2026-12-05T13:50:27.909Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "BTC|1h|short_breakdown|41700",
    "sym": "BTC",
