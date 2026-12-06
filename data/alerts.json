@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-06T13:55:30.060Z",
+ "updated": "2026-12-06T16:10:32.500Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1day|short_breakdown|59.04",
+   "sym": "SOL",
+   "tf": "1day",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 59.044364661642675,
+   "entryLo": 59.044364661642675,
+   "entryHi": 59.044364661642675,
+   "trigger": 60.13,
+   "sl": 64.47254135342934,
+   "tps": [
+    {
+     "p": 48.188011278069354,
+     "rr": 2
+    },
+    {
+     "p": 42.75983458628269,
+     "rr": 3
+    },
+    {
+     "p": 37.33165789449603,
+     "rr": 4
+    }
+   ],
+   "conf": 81,
+   "smcOk": 3,
+   "trail": {
+    "activation": 48.188011278069354,
+    "callback": 5,
+    "beAfterTp1": 59.044364661642675
+   },
+   "lev": 3,
+   "liq": 78.4305977255487,
+   "bt": {
+    "n": 20,
+    "winrate": 55.00000000000001,
+    "expR": 0.3080999619779365
+   },
+   "price": 62.08,
+   "at": "2026-12-06T16:10:31.405Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "SOL|1h|short_rally|62.29",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 62.289861698746435,
+   "entryLo": 62.14,
+   "entryHi": 62.43972339749288,
+   "trigger": null,
+   "sl": 63.338893589971505,
+   "tps": [
+    {
+     "p": 59.8,
+     "rr": 2.3734852291656763
+    },
+    {
+     "p": 58.35,
+     "rr": 3.755712034784208
+    },
+    {
+     "p": 57.44,
+     "rr": 4.623178512793086
+    }
+   ],
+   "conf": 83,
+   "smcOk": 2,
+   "trail": {
+    "activation": 59.8,
+    "callback": 2.9,
+    "beAfterTp1": 62.289861698746435
+   },
+   "lev": 3,
+   "liq": 82.74169962316819,
+   "bt": {
+    "n": 30,
+    "winrate": 43.333333333333336,
+    "expR": 0.0652605720286122
+   },
+   "price": 62.08,
+   "at": "2026-12-06T16:10:30.841Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "ETH|1h|short_rally|1428",
    "sym": "ETH",
