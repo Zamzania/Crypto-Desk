@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-06T11:10:35.755Z",
+ "updated": "2026-12-06T12:00:49.870Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "ETH|1h|short_rally|1410",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1410.294131941427,
+   "entryLo": 1407.01,
+   "entryHi": 1413.578263882854,
+   "trigger": null,
+   "sl": 1433.2830555314154,
+   "tps": [
+    {
+     "p": 1379.36,
+     "rr": 1.3456102814182536
+    },
+    {
+     "p": 1300,
+     "rr": 4.7977075355307015
+    },
+    {
+     "p": 1243.2,
+     "rr": 7.268462626679733
+    }
+   ],
+   "conf": 88,
+   "smcOk": 2,
+   "trail": {
+    "activation": 1379.36,
+    "callback": 2.8,
+    "beAfterTp1": 1410.294131941427
+   },
+   "lev": 3,
+   "liq": 1873.3407052621956,
+   "bt": {
+    "n": 28,
+    "winrate": 60.71428571428571,
+    "expR": 0.45827479106802066
+   },
+   "price": 1404.6,
+   "at": "2026-12-06T12:00:44.702Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
+  {
+   "key": "BTC|1h|short_rally|45100",
+   "sym": "BTC",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 45103.57112591731,
+   "entryLo": 44997.69,
+   "entryHi": 45209.45225183461,
+   "trigger": null,
+   "sl": 45844.73900733844,
+   "tps": [
+    {
+     "p": 44031,
+     "rr": 1.4471365432899594
+    },
+    {
+     "p": 43420,
+     "rr": 2.271511175968941
+    },
+    {
+     "p": 42540.02,
+     "rr": 3.458799538104543
+    }
+   ],
+   "conf": 73,
+   "smcOk": 3,
+   "trail": {
+    "activation": 44031,
+    "callback": 2.8,
+    "beAfterTp1": 45103.57112591731
+   },
+   "lev": 3,
+   "liq": 59912.57697892683,
+   "bt": {
+    "n": 22,
+    "winrate": 45.45454545454545,
+    "expR": 0.03446695110769853
+   },
+   "price": 44962.03,
+   "at": "2026-12-06T12:00:42.811Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "SOL|1day|short_breakdown|59.07",
    "sym": "SOL",
