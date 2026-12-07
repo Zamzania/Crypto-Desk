@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-07T12:35:31.704Z",
+ "updated": "2026-12-07T12:45:32.871Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "ETH|1h|short_rally|1467",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1467.398097457903,
+   "entryLo": 1464.74,
+   "entryHi": 1470.056194915806,
+   "trigger": null,
+   "sl": 1486.0047796632239,
+   "tps": [
+    {
+     "p": 1424.1,
+     "rr": 2.3270187011374643
+    },
+    {
+     "p": 1407.01,
+     "rr": 3.245505931231223
+    },
+    {
+     "p": 1379.36,
+     "rr": 4.731531204027748
+    }
+   ],
+   "conf": 88,
+   "smcOk": 1,
+   "trail": {
+    "activation": 1424.1,
+    "callback": 2.2,
+    "beAfterTp1": 1467.398097457903
+   },
+   "lev": 4,
+   "liq": 1826.9106313350894,
+   "bt": {
+    "n": 28,
+    "winrate": 57.14285714285714,
+    "expR": 0.40502288270797066
+   },
+   "price": 1463.77,
+   "at": "2026-12-07T12:45:29.369Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
+  {
+   "key": "BTC|1h|short_rally|47070",
+   "sym": "BTC",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 47071.60529430982,
+   "entryLo": 46977.37,
+   "entryHi": 47165.840588619634,
+   "trigger": null,
+   "sl": 47731.25235447852,
+   "tps": [
+    {
+     "p": 45552.11,
+     "rr": 2.3034974095408085
+    },
+    {
+     "p": 44997.69,
+     "rr": 3.1439771652729216
+    },
+    {
+     "p": 44587.09,
+     "rr": 3.7664312392666655
+    }
+   ],
+   "conf": 88,
+   "smcOk": 1,
+   "trail": {
+    "activation": 45552.11,
+    "callback": 2.4,
+    "beAfterTp1": 47071.60529430982
+   },
+   "lev": 4,
+   "liq": 58604.14859141573,
+   "bt": {
+    "n": 21,
+    "winrate": 47.61904761904761,
+    "expR": 0.08773670728067938
+   },
+   "price": 46935.7,
+   "at": "2026-12-07T12:45:28.001Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "BNB|1h|short_rally|454",
    "sym": "BNB",
