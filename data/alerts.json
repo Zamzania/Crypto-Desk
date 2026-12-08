@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-08T00:50:40.604Z",
+ "updated": "2026-12-08T00:55:34.901Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|1h|short_rally|448.4",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 448.3801373506228,
+   "entryLo": 447.72,
+   "entryHi": 449.0402747012456,
+   "trigger": null,
+   "sl": 455.8405494024912,
+   "tps": [
+    {
+     "p": 435.98,
+     "rr": 1.662124995832811
+    },
+    {
+     "p": 420.55,
+     "rr": 3.7303753676250384
+    },
+    {
+     "p": 403.96,
+     "rr": 5.954113129649218
+    }
+   ],
+   "conf": 68,
+   "smcOk": 2,
+   "trail": {
+    "activation": 435.98,
+    "callback": 1.8,
+    "beAfterTp1": 448.3801373506228
+   },
+   "lev": 4,
+   "liq": 558.2332710015255,
+   "bt": {
+    "n": 21,
+    "winrate": 42.857142857142854,
+    "expR": 0.10317590388260356
+   },
+   "price": 447.02,
+   "at": "2026-12-08T00:55:34.346Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
+  {
+   "key": "ETH|1h|short_rally|1440",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1440.1675596459909,
+   "entryLo": 1437.7,
+   "entryHi": 1442.6351192919815,
+   "trigger": null,
+   "sl": 1474.610238583963,
+   "tps": [
+    {
+     "p": 1407.01,
+     "rr": 0.9626881725926222
+    },
+    {
+     "p": 1379.36,
+     "rr": 1.7654712560396135
+    },
+    {
+     "p": 1300,
+     "rr": 4.069589357390534
+    }
+   ],
+   "conf": 74,
+   "smcOk": 1,
+   "trail": {
+    "activation": 1407.01,
+    "callback": 2.1,
+    "beAfterTp1": 1440.1675596459909
+   },
+   "lev": 4,
+   "liq": 1793.0086117592589,
+   "bt": {
+    "n": 30,
+    "winrate": 53.333333333333336,
+    "expR": 0.3776978027724755
+   },
+   "price": 1434.3,
+   "at": "2026-12-08T00:55:31.104Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "BTC|1h|short_rally|47060",
    "sym": "BTC",
