@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-08T14:50:37.911Z",
+ "updated": "2026-12-08T15:00:53.767Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_rally|59.17",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 59.16876053919088,
+   "entryLo": 59.08,
+   "entryHi": 59.25752107838176,
+   "trigger": null,
+   "sl": 61.025042156763526,
+   "tps": [
+    {
+     "p": 57.44,
+     "rr": 0.9313029460753265
+    },
+    {
+     "p": 55.88,
+     "rr": 1.7716926720911002
+    },
+    {
+     "p": 53.02,
+     "rr": 3.31240716978669
+    }
+   ],
+   "conf": 74,
+   "smcOk": 3,
+   "trail": {
+    "activation": 57.44,
+    "callback": 1.8,
+    "beAfterTp1": 59.16876053919088
+   },
+   "lev": 3,
+   "liq": 78.59583691622522,
+   "bt": {
+    "n": 26,
+    "winrate": 50,
+    "expR": 0.2889537112179307
+   },
+   "price": 58.98,
+   "at": "2026-12-08T15:00:51.478Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "BNB|1h|short_rally|444.5",
    "sym": "BNB",
@@ -180,8 +225,9 @@
    },
    "price": 0.8023,
    "at": "2026-12-08T13:05:29.989Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+   "stage": "tp1",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP",
+   "stageAt": "2026-12-08T15:00:49.283Z"
   },
   {
    "key": "BNB|1h|short_rally|448.2",
@@ -270,8 +316,9 @@
    },
    "price": 0.8031,
    "at": "2026-12-08T12:25:31.801Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+   "stage": "tp1",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP",
+   "stageAt": "2026-12-08T15:00:49.309Z"
   },
   {
    "key": "XRP|1h|short_breakdown|0.8022",
@@ -315,8 +362,9 @@
    },
    "price": 0.8045,
    "at": "2026-12-08T12:20:36.451Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+   "stage": "tp1",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP",
+   "stageAt": "2026-12-08T15:00:49.318Z"
   },
   {
    "key": "SOL|1h|short_rally|60.41",
