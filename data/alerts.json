@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-08T08:55:32.900Z",
+ "updated": "2026-12-08T09:20:35.456Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1day|short_breakdown|59.11",
+   "sym": "SOL",
+   "tf": "1day",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 59.108622736678775,
+   "entryLo": 59.108622736678775,
+   "entryHi": 59.108622736678775,
+   "trigger": 60.13,
+   "sl": 64.2155090532849,
+   "tps": [
+    {
+     "p": 52,
+     "rr": 1.3919680791725426
+    },
+    {
+     "p": 48.89485010346652,
+     "rr": 2
+    },
+    {
+     "p": 43.78796378686039,
+     "rr": 3
+    }
+   ],
+   "conf": 69,
+   "smcOk": 2,
+   "trail": {
+    "activation": 52,
+    "callback": 5,
+    "beAfterTp1": 59.108622736678775
+   },
+   "lev": 3,
+   "liq": 78.51595386855497,
+   "bt": {
+    "n": 21,
+    "winrate": 52.38095238095239,
+    "expR": 0.2842350603305023
+   },
+   "price": 60.15,
+   "at": "2026-12-08T09:20:34.384Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "SOL|1h|short_rally|60.42",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 60.4207361222614,
+   "entryLo": 60.33,
+   "entryHi": 60.5114722445228,
+   "trigger": null,
+   "sl": 61.05588897809121,
+   "tps": [
+    {
+     "p": 58.68,
+     "rr": 2.740657002930708
+    },
+    {
+     "p": 58.35,
+     "rr": 3.2602169749454175
+    },
+    {
+     "p": 57.44,
+     "rr": 4.692942958379933
+    }
+   ],
+   "conf": 73,
+   "smcOk": 1,
+   "trail": {
+    "activation": 58.68,
+    "callback": 1.8,
+    "beAfterTp1": 60.4207361222614
+   },
+   "lev": 3,
+   "liq": 80.25887781573724,
+   "bt": {
+    "n": 26,
+    "winrate": 50,
+    "expR": 0.2683499634574544
+   },
+   "price": 60.15,
+   "at": "2026-12-08T09:20:33.584Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "XRP|1h|short_rally|0.7972",
    "sym": "XRP",
