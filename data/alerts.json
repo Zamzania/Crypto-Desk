@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-09T16:35:31.355Z",
+ "updated": "2026-12-09T16:50:44.127Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BTC|4h|short_breakdown|50560",
+   "sym": "BTC",
+   "tf": "4h",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 50556.998616517885,
+   "entryLo": 50556.998616517885,
+   "entryHi": 50556.998616517885,
+   "trigger": 50855,
+   "sl": 52047.00553392846,
+   "tps": [
+    {
+     "p": 48766.96,
+     "rr": 1.201362621610325
+    },
+    {
+     "p": 48168,
+     "rr": 1.6033473325544252
+    },
+    {
+     "p": 46191.05,
+     "rr": 2.9301532533186476
+    }
+   ],
+   "conf": 62,
+   "smcOk": 2,
+   "trail": {
+    "activation": 48766.96,
+    "callback": 4.4,
+    "beAfterTp1": 50556.998616517885
+   },
+   "lev": 4,
+   "liq": 62943.46327756477,
+   "bt": {
+    "n": 16,
+    "winrate": 56.25,
+    "expR": 0.31376654316223257
+   },
+   "price": 50893.91,
+   "at": "2026-12-09T16:50:37.484Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "XRP|4h|short_rally|0.819",
    "sym": "XRP",
