@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-09T03:25:28.613Z",
+ "updated": "2026-12-09T03:30:42.370Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "XRP|1h|short_rally|0.7848",
+   "sym": "XRP",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.7847500000000001,
+   "entryLo": 0.7821,
+   "entryHi": 0.7874,
+   "trigger": null,
+   "sl": 0.8024353732264217,
+   "tps": [
+    {
+     "p": 0.7641,
+     "rr": 1.1676315639835835
+    },
+    {
+     "p": 0.7508,
+     "rr": 1.919665452650973
+    },
+    {
+     "p": 0.7375,
+     "rr": 2.6716993413183627
+    }
+   ],
+   "conf": 89,
+   "smcOk": 3,
+   "trail": {
+    "activation": 0.7641,
+    "callback": 1.5,
+    "beAfterTp1": 0.7847500000000001
+   },
+   "lev": 4,
+   "liq": 0.9770137500000001,
+   "bt": {
+    "n": 23,
+    "winrate": 56.52173913043478,
+    "expR": 0.3112150221499455
+   },
+   "price": 0.7819,
+   "at": "2026-12-09T03:30:39.390Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
+  {
+   "key": "ETH|1h|short_rally|1409",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1408.9153481054473,
+   "entryLo": 1407,
+   "entryHi": 1410.8306962108943,
+   "trigger": null,
+   "sl": 1431.7613924217887,
+   "tps": [
+    {
+     "p": 1379.36,
+     "rr": 1.2936746377711792
+    },
+    {
+     "p": 1300,
+     "rr": 4.767361325108765
+    },
+    {
+     "p": 1243.2,
+     "rr": 7.253568530763691
+    }
+   ],
+   "conf": 83,
+   "smcOk": 1,
+   "trail": {
+    "activation": 1379.36,
+    "callback": 1.6,
+    "beAfterTp1": 1408.9153481054473
+   },
+   "lev": 4,
+   "liq": 1754.099608391282,
+   "bt": {
+    "n": 31,
+    "winrate": 54.83870967741935,
+    "expR": 0.34152220968602376
+   },
+   "price": 1406.5,
+   "at": "2026-12-09T03:30:37.982Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "SOL|1h|short_rally|59.16",
    "sym": "SOL",
