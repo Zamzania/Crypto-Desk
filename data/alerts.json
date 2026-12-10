@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-10T01:40:35.666Z",
+ "updated": "2026-12-10T01:50:37.432Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|1h|short_rally|448.8",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 448.755,
+   "entryLo": 447.51,
+   "entryHi": 450,
+   "trigger": null,
+   "sl": 457.70656315325454,
+   "tps": [
+    {
+     "p": 440.17,
+     "rr": 0.9590503751156256
+    },
+    {
+     "p": 436.75,
+     "rr": 1.3411065525058952
+    },
+    {
+     "p": 420.55,
+     "rr": 3.1508463401440037
+    }
+   ],
+   "conf": 78,
+   "smcOk": 3,
+   "trail": {
+    "activation": 440.17,
+    "callback": 1.9,
+    "beAfterTp1": 448.755
+   },
+   "lev": 4,
+   "liq": 558.699975,
+   "bt": {
+    "n": 23,
+    "winrate": 43.47826086956522,
+    "expR": 0.12407091134557426
+   },
+   "price": 446.5,
+   "at": "2026-12-10T01:50:36.963Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
   {
    "key": "ETH|1day|short_rally|1520",
    "sym": "ETH",
@@ -720,8 +765,9 @@
    },
    "price": 50902.04,
    "at": "2026-12-09T18:05:34.250Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+   "stage": "tp1",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC",
+   "stageAt": "2026-12-10T01:50:31.838Z"
   },
   {
    "key": "XRP|4h|short_rally|0.8092",
@@ -810,8 +856,9 @@
    },
    "price": 50893.91,
    "at": "2026-12-09T16:50:37.484Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+   "stage": "tp1",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC",
+   "stageAt": "2026-12-10T01:50:31.871Z"
   },
   {
    "key": "XRP|4h|short_rally|0.819",
@@ -900,8 +947,9 @@
    },
    "price": 50846.56,
    "at": "2026-12-09T16:25:26.147Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+   "stage": "tp1",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC",
+   "stageAt": "2026-12-10T01:50:31.880Z"
   },
   {
    "key": "SOL|4h|short_rally|63.22",
@@ -1081,8 +1129,9 @@
    },
    "price": 50720.33,
    "at": "2026-12-09T15:35:25.778Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+   "stage": "tp1",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC",
+   "stageAt": "2026-12-10T01:50:31.890Z"
   },
   {
    "key": "SOL|4h|short_rally|63.24",
