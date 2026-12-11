@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-11T15:15:34.387Z",
+ "updated": "2026-12-11T15:25:33.447Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|1h|short_breakdown|433.4",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 433.37872319436445,
+   "entryLo": 433.37872319436445,
+   "entryHi": 433.37872319436445,
+   "trigger": 434.27,
+   "sl": 441.26228802113314,
+   "tps": [
+    {
+     "p": 420.55,
+     "rr": 1.627274396324419
+    },
+    {
+     "p": 403.96,
+     "rr": 3.731652347739062
+    },
+    {
+     "p": 398.65,
+     "rr": 4.405205507595104
+    }
+   ],
+   "conf": 89,
+   "smcOk": 2,
+   "trail": {
+    "activation": 420.55,
+    "callback": 1.5,
+    "beAfterTp1": 433.37872319436445
+   },
+   "lev": 4,
+   "liq": 539.5565103769837,
+   "bt": {
+    "n": 18,
+    "winrate": 44.44444444444444,
+    "expR": 0.16575267272995736
+   },
+   "price": 438.01,
+   "at": "2026-12-11T15:25:32.670Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
+  {
+   "key": "ETH|1h|short_rally|1434",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1434.37,
+   "entryLo": 1429.01,
+   "entryHi": 1439.73,
+   "trigger": null,
+   "sl": 1476.0938482815664,
+   "tps": [
+    {
+     "p": 1379.36,
+     "rr": 1.3184306401646881
+    },
+    {
+     "p": 1300,
+     "rr": 3.220460373003618
+    },
+    {
+     "p": 1243.2,
+     "rr": 4.581792137434707
+    }
+   ],
+   "conf": 81,
+   "smcOk": 3,
+   "trail": {
+    "activation": 1379.36,
+    "callback": 1.8,
+    "beAfterTp1": 1434.37
+   },
+   "lev": 4,
+   "liq": 1785.79065,
+   "bt": {
+    "n": 34,
+    "winrate": 50,
+    "expR": 0.15536903501312785
+   },
+   "price": 1428.15,
+   "at": "2026-12-11T15:25:27.888Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "BNB|1h|short_rally|438",
    "sym": "BNB",
