@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-12T04:45:34.395Z",
+ "updated": "2026-12-12T05:30:39.582Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "XRP|1h|short_rally|0.7863",
+   "sym": "XRP",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.78635,
+   "entryLo": 0.7853,
+   "entryHi": 0.7874,
+   "trigger": null,
+   "sl": 0.8022309141336543,
+   "tps": [
+    {
+     "p": 0.7736,
+     "rr": 0.8028505092777147
+    },
+    {
+     "p": 0.7641,
+     "rr": 1.4010528495238503
+    },
+    {
+     "p": 0.7508,
+     "rr": 2.238536125868443
+    }
+   ],
+   "conf": 63,
+   "smcOk": 2,
+   "trail": {
+    "activation": 0.7736,
+    "callback": 1.2,
+    "beAfterTp1": 0.78635
+   },
+   "lev": 4,
+   "liq": 0.9790057500000001,
+   "bt": {
+    "n": 27,
+    "winrate": 55.55555555555556,
+    "expR": 0.264518899098119
+   },
+   "price": 0.7838,
+   "at": "2026-12-12T05:30:37.297Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
+  {
+   "key": "XRP|1h|long_pullback|0.7813",
+   "sym": "XRP",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 0.78135,
+   "entryLo": 0.7801,
+   "entryHi": 0.7826,
+   "trigger": null,
+   "sl": 0.7686690858663457,
+   "tps": [
+    {
+     "p": 0.7924,
+     "rr": 0.8713882834892867
+    },
+    {
+     "p": 0.8039,
+     "rr": 1.7782629676636534
+    },
+    {
+     "p": 0.8144,
+     "rr": 2.606278983648953
+    }
+   ],
+   "conf": 61,
+   "smcOk": 1,
+   "trail": {
+    "activation": 0.7924,
+    "callback": 1.2,
+    "beAfterTp1": 0.78135
+   },
+   "lev": 4,
+   "liq": 0.58991925,
+   "bt": {
+    "n": 11,
+    "winrate": 36.36363636363637,
+    "expR": -0.4468925671412252
+   },
+   "price": 0.7838,
+   "at": "2026-12-12T05:30:37.117Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
   {
    "key": "XRP|4h|short_breakdown|0.7768",
    "sym": "XRP",
