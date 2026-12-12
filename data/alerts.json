@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-12T23:15:36.768Z",
+ "updated": "2026-12-12T23:55:33.800Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_rally|57.45",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 57.455,
+   "entryLo": 57.25,
+   "entryHi": 57.66,
+   "trigger": null,
+   "sl": 59.29494317953682,
+   "tps": [
+    {
+     "p": 55.98,
+     "rr": 0.8016551904452335
+    },
+    {
+     "p": 53.02,
+     "rr": 2.4104005217793922
+    },
+    {
+     "p": 52,
+     "rr": 2.964765467036436
+    }
+   ],
+   "conf": 85,
+   "smcOk": 2,
+   "trail": {
+    "activation": 55.98,
+    "callback": 1.1,
+    "beAfterTp1": 57.455
+   },
+   "lev": 4,
+   "liq": 71.531475,
+   "bt": {
+    "n": 30,
+    "winrate": 46.666666666666664,
+    "expR": 0.22570395915145083
+   },
+   "price": 57.11,
+   "at": "2026-12-12T23:55:31.942Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "XRP|1h|short_rally|0.7827",
    "sym": "XRP",
