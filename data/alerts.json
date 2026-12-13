@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-13T01:00:51.881Z",
+ "updated": "2026-12-13T02:05:33.345Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "XRP|1h|long_pullback|0.7788",
+   "sym": "XRP",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 0.77875,
+   "entryLo": 0.7774,
+   "entryHi": 0.7801,
+   "trigger": null,
+   "sl": 0.7696642506419115,
+   "tps": [
+    {
+     "p": 0.7924,
+     "rr": 1.5023526912337752
+    },
+    {
+     "p": 0.8039,
+     "rr": 2.768071075789704
+    },
+    {
+     "p": 0.8060072480742658,
+     "rr": 3
+    }
+   ],
+   "conf": 63,
+   "smcOk": 3,
+   "trail": {
+    "activation": 0.7924,
+    "callback": 0.9,
+    "beAfterTp1": 0.77875
+   },
+   "lev": 5,
+   "liq": 0.62689375,
+   "bt": {
+    "n": 12,
+    "winrate": 33.33333333333333,
+    "expR": -0.5001307874675626
+   },
+   "price": 0.7802,
+   "at": "2026-12-13T02:05:30.742Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
   {
    "key": "ETH|1h|short_rally|1469",
    "sym": "ETH",
