@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-14T16:50:35.245Z",
+ "updated": "2026-12-14T16:55:28.582Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_rally|57.92",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 57.92,
+   "entryLo": 56.96,
+   "entryHi": 58.88,
+   "trigger": null,
+   "sl": 59.29650853982068,
+   "tps": [
+    {
+     "p": 55.98,
+     "rr": 1.409362850921896
+    },
+    {
+     "p": 53.02,
+     "rr": 3.559730912122305
+    },
+    {
+     "p": 52,
+     "rr": 4.300736122400828
+    }
+   ],
+   "conf": 85,
+   "smcOk": 4,
+   "trail": {
+    "activation": 55.98,
+    "callback": 1.4,
+    "beAfterTp1": 57.92
+   },
+   "lev": 4,
+   "liq": 72.11040000000001,
+   "bt": {
+    "n": 30,
+    "winrate": 46.666666666666664,
+    "expR": 0.1841617131644771
+   },
+   "price": 56.94,
+   "at": "2026-12-14T16:55:27.180Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "ETH|1h|short_rally|1459",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1458.905,
+   "entryLo": 1446.35,
+   "entryHi": 1471.46,
+   "trigger": null,
+   "sl": 1504.6879542823228,
+   "tps": [
+    {
+     "p": 1416.83,
+     "rr": 0.9190101569361921
+    },
+    {
+     "p": 1379.36,
+     "rr": 1.737437027533913
+    },
+    {
+     "p": 1367.3390914353542,
+     "rr": 2
+    }
+   ],
+   "conf": 64,
+   "smcOk": 3,
+   "trail": {
+    "activation": 1416.83,
+    "callback": 1.4,
+    "beAfterTp1": 1458.905
+   },
+   "lev": 4,
+   "liq": 1816.3367250000001,
+   "bt": {
+    "n": 35,
+    "winrate": 45.714285714285715,
+    "expR": 0.03512062574080955
+   },
+   "price": 1443.07,
+   "at": "2026-12-14T16:55:24.945Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "BNB|1h|short_rally|446.8",
    "sym": "BNB",
