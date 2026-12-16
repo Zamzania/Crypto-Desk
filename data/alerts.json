@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-16T19:50:35.957Z",
+ "updated": "2026-12-16T19:55:28.490Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|1h|short_rally|428.9",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 428.875,
+   "entryLo": 427.65,
+   "entryHi": 430.1,
+   "trigger": null,
+   "sl": 440.224315161829,
+   "tps": [
+    {
+     "p": 417.57,
+     "rr": 0.9960953448558698
+    },
+    {
+     "p": 403.96,
+     "rr": 2.1952866445894736
+    },
+    {
+     "p": 398.65,
+     "rr": 2.663156284676574
+    }
+   ],
+   "conf": 83,
+   "smcOk": 3,
+   "trail": {
+    "activation": 417.57,
+    "callback": 1.6,
+    "beAfterTp1": 428.875
+   },
+   "lev": 5,
+   "liq": 512.505625,
+   "bt": {
+    "n": 28,
+    "winrate": 50,
+    "expR": 0.11916182159223487
+   },
+   "price": 426.48,
+   "at": "2026-12-16T19:55:28.063Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
+  {
+   "key": "ETH|1h|short_rally|1354",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1353.5302520382943,
+   "entryLo": 1351.2,
+   "entryHi": 1355.8605040765885,
+   "trigger": null,
+   "sl": 1388.681008153177,
+   "tps": [
+    {
+     "p": 1304.55,
+     "rr": 1.3934338105903907
+    },
+    {
+     "p": 1243.2,
+     "rr": 3.138773222337062
+    },
+    {
+     "p": 1212.927227578764,
+     "rr": 4
+    }
+   ],
+   "conf": 73,
+   "smcOk": 2,
+   "trail": {
+    "activation": 1304.55,
+    "callback": 2.1,
+    "beAfterTp1": 1353.5302520382943
+   },
+   "lev": 4,
+   "liq": 1685.1451637876764,
+   "bt": {
+    "n": 38,
+    "winrate": 50,
+    "expR": 0.13037895191169693
+   },
+   "price": 1350.74,
+   "at": "2026-12-16T19:55:24.910Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "BTC|4h|short_breakdown|43440",
    "sym": "BTC",
