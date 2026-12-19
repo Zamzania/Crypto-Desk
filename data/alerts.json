@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-19T21:00:49.740Z",
+ "updated": "2026-12-19T21:10:35.829Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_breakdown|60.01",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 60.01499159583851,
+   "entryLo": 60.01499159583851,
+   "entryHi": 60.01499159583851,
+   "trigger": 60.13,
+   "sl": 60.6812815156056,
+   "tps": [
+    {
+     "p": 59.15,
+     "rr": 1.2982210448882099
+    },
+    {
+     "p": 58.68241175630433,
+     "rr": 2
+    },
+    {
+     "p": 58.016121836537245,
+     "rr": 3
+    }
+   ],
+   "conf": 61,
+   "smcOk": 3,
+   "trail": {
+    "activation": 59.15,
+    "callback": 1.4,
+    "beAfterTp1": 60.01499159583851
+   },
+   "lev": 4,
+   "liq": 74.71866453681895,
+   "bt": {
+    "n": 19,
+    "winrate": 57.89473684210527,
+    "expR": 0.31584135256224544
+   },
+   "price": 60.32,
+   "at": "2026-12-19T21:10:34.465Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "XRP|1h|short_rally|0.8011",
+   "sym": "XRP",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.8011,
+   "entryLo": 0.7959,
+   "entryHi": 0.8063,
+   "trigger": null,
+   "sl": 0.8221195596398897,
+   "tps": [
+    {
+     "p": 0.7621,
+     "rr": 1.855414702693779
+    },
+    {
+     "p": 0.7590608807202207,
+     "rr": 2
+    },
+    {
+     "p": 0.738041321080331,
+     "rr": 3
+    }
+   ],
+   "conf": 80,
+   "smcOk": 4,
+   "trail": {
+    "activation": 0.7621,
+    "callback": 1.2,
+    "beAfterTp1": 0.8011
+   },
+   "lev": 5,
+   "liq": 0.9573145000000001,
+   "bt": {
+    "n": 35,
+    "winrate": 48.57142857142857,
+    "expR": 0.03607004747783305
+   },
+   "price": 0.7943,
+   "at": "2026-12-19T21:10:33.351Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
   {
    "key": "ETH|1h|long_pullback|1545",
    "sym": "ETH",
