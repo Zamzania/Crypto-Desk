@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-19T21:10:35.829Z",
+ "updated": "2026-12-19T21:30:42.313Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "ETH|1h|long_pullback|1547",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 1547.3899999999999,
+   "entryLo": 1541.74,
+   "entryHi": 1553.04,
+   "trigger": null,
+   "sl": 1529.7734014499747,
+   "tps": [
+    {
+     "p": 1574.21,
+     "rr": 1.522427835534791
+    },
+    {
+     "p": 1589.97,
+     "rr": 2.417038674014588
+    },
+    {
+     "p": 1711.08,
+     "rr": 9.291805085707999
+    }
+   ],
+   "conf": 65,
+   "smcOk": 2,
+   "trail": {
+    "activation": 1574.21,
+    "callback": 1.5,
+    "beAfterTp1": 1547.3899999999999
+   },
+   "lev": 4,
+   "liq": 1168.27945,
+   "bt": {
+    "n": 12,
+    "winrate": 8.333333333333332,
+    "expR": -0.8691626235652303
+   },
+   "price": 1557.5,
+   "at": "2026-12-19T21:30:38.785Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "SOL|1h|short_breakdown|60.01",
    "sym": "SOL",
