@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-19T04:20:37.819Z",
+ "updated": "2026-12-19T05:20:45.040Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1day|short_rally|60.64",
+   "sym": "SOL",
+   "tf": "1day",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 60.63642676982697,
+   "entryLo": 60.13,
+   "entryHi": 61.142853539653935,
+   "trigger": null,
+   "sl": 64.18141415861574,
+   "tps": [
+    {
+     "p": 52,
+     "rr": 2.4362362464645644
+    },
+    {
+     "p": 50.00146460346066,
+     "rr": 3
+    },
+    {
+     "p": 46.45647721467189,
+     "rr": 4
+    }
+   ],
+   "conf": 70,
+   "smcOk": 3,
+   "trail": {
+    "activation": 52,
+    "callback": 5,
+    "beAfterTp1": 60.63642676982697
+   },
+   "lev": 4,
+   "liq": 75.49235132843458,
+   "bt": {
+    "n": 26,
+    "winrate": 46.15384615384615,
+    "expR": 0.07343283170120428
+   },
+   "price": 59.95,
+   "at": "2026-12-19T05:20:43.770Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "SOL|1h|short_rally|60.5",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 60.5,
+   "entryLo": 60.13,
+   "entryHi": 60.87,
+   "trigger": null,
+   "sl": 61.43839568902643,
+   "tps": [
+    {
+     "p": 59.65,
+     "rr": 0.9058012626655004
+    },
+    {
+     "p": 59.08,
+     "rr": 1.5132209329235413
+    },
+    {
+     "p": 57.84,
+     "rr": 2.834625127870852
+    }
+   ],
+   "conf": 74,
+   "smcOk": 1,
+   "trail": {
+    "activation": 59.65,
+    "callback": 1.9,
+    "beAfterTp1": 60.5
+   },
+   "lev": 4,
+   "liq": 75.3225,
+   "bt": {
+    "n": 33,
+    "winrate": 42.42424242424242,
+    "expR": 0.12298211860019105
+   },
+   "price": 59.95,
+   "at": "2026-12-19T05:20:43.081Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "XRP|4h|short_rally|0.7914",
    "sym": "XRP",
