@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-20T14:25:32.459Z",
+ "updated": "2026-12-20T14:31:03.086Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|1h|long_pullback|443.9",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 443.875,
+   "entryLo": 439.95,
+   "entryHi": 447.8,
+   "trigger": null,
+   "sl": 434.2001850719897,
+   "tps": [
+    {
+     "p": 452.27,
+     "rr": 0.8677168568563509
+    },
+    {
+     "p": 459.62,
+     "rr": 1.6274213116382703
+    },
+    {
+     "p": 467,
+     "rr": 2.390226600929501
+    }
+   ],
+   "conf": 61,
+   "smcOk": 4,
+   "trail": {
+    "activation": 452.27,
+    "callback": 1.1,
+    "beAfterTp1": 443.875
+   },
+   "lev": 6,
+   "liq": 372.1152083333333,
+   "bt": {
+    "n": 11,
+    "winrate": 27.27272727272727,
+    "expR": -0.49057273215582237
+   },
+   "price": 449,
+   "at": "2026-12-20T14:31:02.561Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
+  {
+   "key": "SOL|1day|short_rally|60.63",
+   "sym": "SOL",
+   "tf": "1day",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 60.62974322504341,
+   "entryLo": 60.13,
+   "entryHi": 61.129486450086816,
+   "trigger": null,
+   "sl": 64.12794580034726,
+   "tps": [
+    {
+     "p": 52.97,
+     "rr": 2.1896225447658924
+    },
+    {
+     "p": 50.13513549913186,
+     "rr": 3
+    },
+    {
+     "p": 46.63693292382801,
+     "rr": 4
+    }
+   ],
+   "conf": 68,
+   "smcOk": 3,
+   "trail": {
+    "activation": 52.97,
+    "callback": 5,
+    "beAfterTp1": 60.62974322504341
+   },
+   "lev": 4,
+   "liq": 75.48403031517906,
+   "bt": {
+    "n": 26,
+    "winrate": 46.15384615384615,
+    "expR": 0.07343283170120968
+   },
+   "price": 59.96,
+   "at": "2026-12-20T14:31:01.607Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "SOL|1h|short_rally|60.77",
    "sym": "SOL",
