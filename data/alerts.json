@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-21T20:30:54.583Z",
+ "updated": "2026-12-21T20:40:51.590Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "XRP|1h|short_rally|0.7484",
+   "sym": "XRP",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.7484,
+   "entryLo": 0.7461,
+   "entryHi": 0.7507,
+   "trigger": null,
+   "sl": 0.7670669039410822,
+   "tps": [
+    {
+     "p": 0.732,
+     "rr": 0.8785602610782558
+    },
+    {
+     "p": 0.7152,
+     "rr": 1.7785488212072045
+    },
+    {
+     "p": 0.7110661921178354,
+     "rr": 2
+    }
+   ],
+   "conf": 62,
+   "smcOk": 1,
+   "trail": {
+    "activation": 0.732,
+    "callback": 1.2,
+    "beAfterTp1": 0.7484
+   },
+   "lev": 5,
+   "liq": 0.894338,
+   "bt": {
+    "n": 30,
+    "winrate": 50,
+    "expR": 0.08985621600561962
+   },
+   "price": 0.7455,
+   "at": "2026-12-21T20:40:48.908Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
+  {
+   "key": "ETH|1h|short_rally|1482",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1482.0749999999998,
+   "entryLo": 1466.35,
+   "entryHi": 1497.8,
+   "trigger": null,
+   "sl": 1523.714225131058,
+   "tps": [
+    {
+     "p": 1437.73,
+     "rr": 1.0649813933958996
+    },
+    {
+     "p": 1376.17,
+     "rr": 2.54339507199443
+    },
+    {
+     "p": 1357.1573246068256,
+     "rr": 3
+    }
+   ],
+   "conf": 66,
+   "smcOk": 2,
+   "trail": {
+    "activation": 1437.73,
+    "callback": 1.5,
+    "beAfterTp1": 1482.0749999999998
+   },
+   "lev": 4,
+   "liq": 1845.1833749999998,
+   "bt": {
+    "n": 39,
+    "winrate": 46.15384615384615,
+    "expR": 0.02761580338575036
+   },
+   "price": 1463.4,
+   "at": "2026-12-21T20:40:47.732Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "XRP|4h|short_rally|0.75",
    "sym": "XRP",
