@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-21T10:15:43.459Z",
+ "updated": "2026-12-21T10:20:57.090Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "XRP|4h|short_rally|0.7622",
+   "sym": "XRP",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.7621892610118872,
+   "entryLo": 0.7604,
+   "entryHi": 0.7639785220237744,
+   "trigger": null,
+   "sl": 0.7872570440475488,
+   "tps": [
+    {
+     "p": 0.732,
+     "rr": 1.204305182031446
+    },
+    {
+     "p": 0.7152,
+     "rr": 1.8744881007243457
+    },
+    {
+     "p": 0.6996,
+     "rr": 2.496800810939177
+    }
+   ],
+   "conf": 79,
+   "smcOk": 1,
+   "trail": {
+    "activation": 0.732,
+    "callback": 2.8,
+    "beAfterTp1": 0.7621892610118872
+   },
+   "lev": 5,
+   "liq": 0.9108161669092053,
+   "bt": {
+    "n": 24,
+    "winrate": 45.83333333333333,
+    "expR": 0.10235545350115181
+   },
+   "price": 0.7601,
+   "at": "2026-12-21T10:20:54.699Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
+  {
+   "key": "XRP|1h|short_rally|0.7622",
+   "sym": "XRP",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.7622,
+   "entryLo": 0.7604,
+   "entryHi": 0.764,
+   "trigger": null,
+   "sl": 0.7837557398519711,
+   "tps": [
+    {
+     "p": 0.7411,
+     "rr": 0.9788576103116479
+    },
+    {
+     "p": 0.732,
+     "rr": 1.4010189493560075
+    },
+    {
+     "p": 0.7190885202960577,
+     "rr": 2
+    }
+   ],
+   "conf": 66,
+   "smcOk": 2,
+   "trail": {
+    "activation": 0.7411,
+    "callback": 1.2,
+    "beAfterTp1": 0.7622
+   },
+   "lev": 5,
+   "liq": 0.910829,
+   "bt": {
+    "n": 32,
+    "winrate": 50,
+    "expR": 0.06203216330710962
+   },
+   "price": 0.7601,
+   "at": "2026-12-21T10:20:54.418Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
   {
    "key": "SOL|1h|short_rally|58.23",
    "sym": "SOL",
