@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-22T20:35:37.713Z",
+ "updated": "2026-12-22T20:40:39.668Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|1h|short_rally|456.7",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 456.66499999999996,
+   "entryLo": 453.33,
+   "entryHi": 460,
+   "trigger": null,
+   "sl": 462.7728110936691,
+   "tps": [
+    {
+     "p": 449.9,
+     "rr": 1.1075981061385582
+    },
+    {
+     "p": 444.44937781266174,
+     "rr": 2
+    },
+    {
+     "p": 438.3415667189926,
+     "rr": 3
+    }
+   ],
+   "conf": 63,
+   "smcOk": 3,
+   "trail": {
+    "activation": 449.9,
+    "callback": 1.2,
+    "beAfterTp1": 456.66499999999996
+   },
+   "lev": 6,
+   "liq": 530.4925083333334,
+   "bt": {
+    "n": 31,
+    "winrate": 51.61290322580645,
+    "expR": 0.06569334116234253
+   },
+   "price": 452.5,
+   "at": "2026-12-22T20:40:38.975Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
   {
    "key": "SOL|1h|short_breakdown|58.52",
    "sym": "SOL",
