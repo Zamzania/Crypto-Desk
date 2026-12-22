@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-22T22:25:38.095Z",
+ "updated": "2026-12-22T22:30:52.151Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|4h|short_rally|468.1",
+   "sym": "BNB",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 468.08075130257635,
+   "entryLo": 467,
+   "entryHi": 469.16150260515263,
+   "trigger": null,
+   "sl": 475.64601042061054,
+   "tps": [
+    {
+     "p": 460,
+     "rr": 1.0681393956901377
+    },
+    {
+     "p": 447.8,
+     "rr": 2.6807741791990627
+    },
+    {
+     "p": 439.95,
+     "rr": 3.7184121341617766
+    }
+   ],
+   "conf": 75,
+   "smcOk": 3,
+   "trail": {
+    "activation": 460,
+    "callback": 2.8,
+    "beAfterTp1": 468.08075130257635
+   },
+   "lev": 6,
+   "liq": 543.7538060964929,
+   "bt": {
+    "n": 15,
+    "winrate": 53.333333333333336,
+    "expR": 0.3875184141787536
+   },
+   "price": 466.5,
+   "at": "2026-12-22T22:30:51.852Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
+  {
+   "key": "XRP|4h|short_breakdown|0.771",
+   "sym": "XRP",
+   "tf": "4h",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 0.7709565379344514,
+   "entryLo": 0.7709565379344514,
+   "entryHi": 0.7709565379344514,
+   "trigger": 0.7743,
+   "sl": 0.7926379827458072,
+   "tps": [
+    {
+     "p": 0.7483,
+     "rr": 1.0449736229102644
+    },
+    {
+     "p": 0.732,
+     "rr": 1.7967685397998778
+    },
+    {
+     "p": 0.7152,
+     "rr": 2.571624650459114
+    }
+   ],
+   "conf": 76,
+   "smcOk": 1,
+   "trail": {
+    "activation": 0.7483,
+    "callback": 3.3,
+    "beAfterTp1": 0.7709565379344514
+   },
+   "lev": 5,
+   "liq": 0.9212930628316695,
+   "bt": {
+    "n": 18,
+    "winrate": 66.66666666666666,
+    "expR": 0.7211716836499226
+   },
+   "price": 0.7894,
+   "at": "2026-12-22T22:30:49.239Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
   {
    "key": "BNB|4h|short_breakdown|465.3",
    "sym": "BNB",
