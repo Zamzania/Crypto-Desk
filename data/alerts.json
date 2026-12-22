@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-22T04:01:02.136Z",
+ "updated": "2026-12-22T04:10:43.193Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|1h|long_pullback|439.1",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 439.05,
+   "entryLo": 433.1,
+   "entryHi": 445,
+   "trigger": null,
+   "sl": 429.0450139497013,
+   "tps": [
+    {
+     "p": 448.3,
+     "rr": 0.9245390201942177
+    },
+    {
+     "p": 459.62,
+     "rr": 2.055974880583249
+    },
+    {
+     "p": 469.0649581508962,
+     "rr": 3
+    }
+   ],
+   "conf": 65,
+   "smcOk": 5,
+   "trail": {
+    "activation": 448.3,
+    "callback": 1,
+    "beAfterTp1": 439.05
+   },
+   "lev": 6,
+   "liq": 368.07025000000004,
+   "bt": {
+    "n": 12,
+    "winrate": 25,
+    "expR": -0.6155428876770582
+   },
+   "price": 446.2,
+   "at": "2026-12-22T04:10:42.446Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
   {
    "key": "SOL|1h|short_rally|58.25",
    "sym": "SOL",
