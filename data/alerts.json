@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-22T05:40:43.177Z",
+ "updated": "2026-12-22T05:45:55.619Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_rally|57.66",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 57.66,
+   "entryLo": 56.96,
+   "entryHi": 58.36,
+   "trigger": null,
+   "sl": 59.19371847969572,
+   "tps": [
+    {
+     "p": 56.29,
+     "rr": 0.8932538912042027
+    },
+    {
+     "p": 55.98,
+     "rr": 1.0953770344693892
+    },
+    {
+     "p": 55.14,
+     "rr": 1.6430655517040815
+    }
+   ],
+   "conf": 70,
+   "smcOk": 2,
+   "trail": {
+    "activation": 56.29,
+    "callback": 1.6,
+    "beAfterTp1": 57.66
+   },
+   "lev": 4,
+   "liq": 71.7867,
+   "bt": {
+    "n": 29,
+    "winrate": 44.827586206896555,
+    "expR": 0.199618588090775
+   },
+   "price": 56.94,
+   "at": "2026-12-22T05:45:53.992Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "BNB|1h|short_rally|447.1",
    "sym": "BNB",
