@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-22T23:45:41.888Z",
+ "updated": "2026-12-22T23:50:42.561Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|long_breakout|60.87",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "long_breakout",
+   "name": "Long saat breakout",
+   "side": 1,
+   "entry": 60.869458038157056,
+   "entryLo": 60.869458038157056,
+   "entryHi": 60.869458038157056,
+   "trigger": 60.69,
+   "sl": 59.82703235691104,
+   "tps": [
+    {
+     "p": 63.27,
+     "rr": 2.302842308118857
+    },
+    {
+     "p": 64.87,
+     "rr": 3.837723910505624
+    },
+    {
+     "p": 67.41,
+     "rr": 6.274348454294606
+    }
+   ],
+   "conf": 68,
+   "smcOk": 2,
+   "trail": {
+    "activation": 63.27,
+    "callback": 2.2,
+    "beAfterTp1": 60.869458038157056
+   },
+   "lev": 4,
+   "liq": 45.95644081880858,
+   "bt": {
+    "n": 12,
+    "winrate": 25,
+    "expR": -0.5743954030121442
+   },
+   "price": 60.37,
+   "at": "2026-12-22T23:50:40.652Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "BTC|1h|long_breakout|48420",
    "sym": "BTC",
