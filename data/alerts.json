@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-22T20:00:58.665Z",
+ "updated": "2026-12-22T20:05:34.208Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|1h|long_pullback|438.6",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 438.62,
+   "entryLo": 433.1,
+   "entryHi": 444.14,
+   "trigger": null,
+   "sl": 428.890744985173,
+   "tps": [
+    {
+     "p": 447.79,
+     "rr": 0.9425182078201563
+    },
+    {
+     "p": 458.078510029654,
+     "rr": 2
+    },
+    {
+     "p": 467.807765044481,
+     "rr": 3
+    }
+   ],
+   "conf": 65,
+   "smcOk": 3,
+   "trail": {
+    "activation": 447.79,
+    "callback": 1.1,
+    "beAfterTp1": 438.62
+   },
+   "lev": 6,
+   "liq": 367.70976666666667,
+   "bt": {
+    "n": 13,
+    "winrate": 23.076923076923077,
+    "expR": -0.5184797076653319
+   },
+   "price": 445.2,
+   "at": "2026-12-22T20:05:33.704Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
   {
    "key": "XRP|4h|short_rally|0.7499",
    "sym": "XRP",
