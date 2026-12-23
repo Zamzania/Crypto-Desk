@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-23T11:05:36.670Z",
+ "updated": "2026-12-23T13:45:43.464Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "XRP|4h|short_rally|0.7618",
+   "sym": "XRP",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.7618054199430924,
+   "entryLo": 0.7598,
+   "entryHi": 0.7638108398861846,
+   "trigger": null,
+   "sl": 0.7881216797723691,
+   "tps": [
+    {
+     "p": 0.7355,
+     "rr": 0.9995880916872395
+    },
+    {
+     "p": 0.7152,
+     "rr": 1.7709743043061164
+    },
+    {
+     "p": 0.6996,
+     "rr": 2.363763709077268
+    }
+   ],
+   "conf": 81,
+   "smcOk": 0,
+   "trail": {
+    "activation": 0.7355,
+    "callback": 3.2,
+    "beAfterTp1": 0.7618054199430924
+   },
+   "lev": 5,
+   "liq": 0.9103574768319954,
+   "bt": {
+    "n": 24,
+    "winrate": 45.83333333333333,
+    "expR": 0.11339329339366781
+   },
+   "price": 0.7596,
+   "at": "2026-12-23T13:45:40.700Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
+  {
+   "key": "ETH|4h|short_rally|1513",
+   "sym": "ETH",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1513.445,
+   "entryLo": 1508.54,
+   "entryHi": 1518.35,
+   "trigger": null,
+   "sl": 1545.7983051366837,
+   "tps": [
+    {
+     "p": 1480,
+     "rr": 1.033742916178242
+    },
+    {
+     "p": 1451.89,
+     "rr": 1.9025876874077332
+    },
+    {
+     "p": 1422.93,
+     "rr": 2.797704890353524
+    }
+   ],
+   "conf": 79,
+   "smcOk": 0,
+   "trail": {
+    "activation": 1480,
+    "callback": 3.6,
+    "beAfterTp1": 1513.445
+   },
+   "lev": 5,
+   "liq": 1808.566775,
+   "bt": {
+    "n": 23,
+    "winrate": 47.82608695652174,
+    "expR": 0.05351757090033036
+   },
+   "price": 1506.94,
+   "at": "2026-12-23T13:45:39.402Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "SOL|1h|short_rally|59.47",
    "sym": "SOL",
