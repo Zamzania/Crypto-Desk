@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-23T00:25:39.452Z",
+ "updated": "2026-12-23T00:31:00.667Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|1h|long_breakout|461",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "long_breakout",
+   "name": "Long saat breakout",
+   "side": 1,
+   "entry": 460.99180710023995,
+   "entryLo": 460.99180710023995,
+   "entryHi": 460.99180710023995,
+   "trigger": 460,
+   "sl": 453.6807233741001,
+   "tps": [
+    {
+     "p": 503.75,
+     "rr": 5.8484069532515
+    },
+    {
+     "p": 537.25,
+     "rr": 10.430490985503122
+    },
+    {
+     "p": 555.59,
+     "rr": 12.939011019876105
+    }
+   ],
+   "conf": 64,
+   "smcOk": 2,
+   "trail": {
+    "activation": 503.75,
+    "callback": 1.6,
+    "beAfterTp1": 460.99180710023995
+   },
+   "lev": 6,
+   "liq": 386.4647982857012,
+   "bt": {
+    "n": 25,
+    "winrate": 48,
+    "expR": 0.2078887073169305
+   },
+   "price": 457.3,
+   "at": "2026-12-23T00:31:00.192Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
+  {
+   "key": "BTC|1h|long_pullback|47250",
+   "sym": "BTC",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 47253.885,
+   "entryLo": 46999.8,
+   "entryHi": 47507.97,
+   "trigger": null,
+   "sl": 45761.785776989454,
+   "tps": [
+    {
+     "p": 48745.12,
+     "rr": 0.9994208005759809
+    },
+    {
+     "p": 50238.0834460211,
+     "rr": 2
+    },
+    {
+     "p": 51730.182669031645,
+     "rr": 3
+    }
+   ],
+   "conf": 63,
+   "smcOk": 4,
+   "trail": {
+    "activation": 48745.12,
+    "callback": 2.1,
+    "beAfterTp1": 47253.885
+   },
+   "lev": 5,
+   "liq": 38039.377425000006,
+   "bt": {
+    "n": 10,
+    "winrate": 10,
+    "expR": -0.9163248667348578
+   },
+   "price": 47619.45,
+   "at": "2026-12-23T00:30:55.581Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "SOL|1h|short_rally|60.61",
    "sym": "SOL",
