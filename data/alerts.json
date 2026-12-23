@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:20:43.788Z",
+ "updated": "2026-12-23T00:25:39.452Z",
  "minConf": 60,
  "active": [
   {
@@ -226,51 +226,6 @@
    "at": "2026-12-22T23:50:40.652Z",
    "stage": "open",
    "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
-  },
-  {
-   "key": "BTC|1h|long_breakout|48420",
-   "sym": "BTC",
-   "tf": "1h",
-   "setup": "long_breakout",
-   "name": "Long saat breakout",
-   "side": 1,
-   "entry": 48417.560742219925,
-   "entryLo": 48417.560742219925,
-   "entryHi": 48417.560742219925,
-   "trigger": 48287.99,
-   "sl": 47678.26971667528,
-   "tps": [
-    {
-     "p": 51100.24,
-     "rr": 3.62871881990411
-    },
-    {
-     "p": 55130,
-     "rr": 9.079562751130263
-    },
-    {
-     "p": 57800.19,
-     "rr": 12.691388010381624
-    }
-   ],
-   "conf": 61,
-   "smcOk": 2,
-   "trail": {
-    "activation": 51100.24,
-    "callback": 2,
-    "beAfterTp1": 48417.560742219925
-   },
-   "lev": 5,
-   "liq": 38976.13639748704,
-   "bt": {
-    "n": 30,
-    "winrate": 43.333333333333336,
-    "expR": 0.05959732768626038
-   },
-   "price": 47982.59,
-   "at": "2026-12-22T23:45:36.360Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
   },
   {
    "key": "BTC|4h|short_rally|48890",
@@ -2889,6 +2844,52 @@
   }
  ],
  "history": [
+  {
+   "key": "BTC|1h|long_breakout|48420",
+   "sym": "BTC",
+   "tf": "1h",
+   "setup": "long_breakout",
+   "name": "Long saat breakout",
+   "side": 1,
+   "entry": 48417.560742219925,
+   "entryLo": 48417.560742219925,
+   "entryHi": 48417.560742219925,
+   "trigger": 48287.99,
+   "sl": 47678.26971667528,
+   "tps": [
+    {
+     "p": 51100.24,
+     "rr": 3.62871881990411
+    },
+    {
+     "p": 55130,
+     "rr": 9.079562751130263
+    },
+    {
+     "p": 57800.19,
+     "rr": 12.691388010381624
+    }
+   ],
+   "conf": 61,
+   "smcOk": 2,
+   "trail": {
+    "activation": 51100.24,
+    "callback": 2,
+    "beAfterTp1": 48417.560742219925
+   },
+   "lev": 5,
+   "liq": 38976.13639748704,
+   "bt": {
+    "n": 30,
+    "winrate": 43.333333333333336,
+    "expR": 0.05959732768626038
+   },
+   "price": 47982.59,
+   "at": "2026-12-22T23:45:36.360Z",
+   "stage": "sl",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC",
+   "stageAt": "2026-12-23T00:25:32.936Z"
+  },
   {
    "key": "BTC|4h|short_breakdown|47220",
    "sym": "BTC",
@@ -5602,52 +5603,6 @@
    "stage": "sl",
    "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP",
    "stageAt": "2026-12-22T20:45:55.420Z"
-  },
-  {
-   "key": "XRP|4h|short_rally|0.7499",
-   "sym": "XRP",
-   "tf": "4h",
-   "setup": "short_rally",
-   "name": "Short di area resistance",
-   "side": -1,
-   "entry": 0.7499119852195393,
-   "entryLo": 0.7483,
-   "entryHi": 0.7515239704390786,
-   "trigger": null,
-   "sl": 0.7685479408781573,
-   "tps": [
-    {
-     "p": 0.732,
-     "rr": 0.9611519552664374
-    },
-    {
-     "p": 0.7152,
-     "rr": 1.8626351047088474
-    },
-    {
-     "p": 0.6996,
-     "rr": 2.6997266006196523
-    }
-   ],
-   "conf": 64,
-   "smcOk": 1,
-   "trail": {
-    "activation": 0.732,
-    "callback": 2.6,
-    "beAfterTp1": 0.7499119852195393
-   },
-   "lev": 5,
-   "liq": 0.8961448223373495,
-   "bt": {
-    "n": 24,
-    "winrate": 45.83333333333333,
-    "expR": 0.11339329335464288
-   },
-   "price": 0.7477,
-   "at": "2026-12-22T20:00:56.186Z",
-   "stage": "sl",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP",
-   "stageAt": "2026-12-22T20:45:55.342Z"
   }
  ]
 }
