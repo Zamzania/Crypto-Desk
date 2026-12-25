@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-25T13:05:38.494Z",
+ "updated": "2026-12-25T13:15:38.166Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "ETH|1h|long_breakout|1593",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "long_breakout",
+   "name": "Long saat breakout",
+   "side": 1,
+   "entry": 1593.098895194612,
+   "entryLo": 1593.098895194612,
+   "entryHi": 1593.098895194612,
+   "trigger": 1589.97,
+   "sl": 1577.454419221552,
+   "tps": [
+    {
+     "p": 1625.73,
+     "rr": 2.085790847937587
+    },
+    {
+     "p": 1711.08,
+     "rr": 7.541390648593974
+    },
+    {
+     "p": 1785,
+     "rr": 12.26638112620992
+    }
+   ],
+   "conf": 61,
+   "smcOk": 1,
+   "trail": {
+    "activation": 1625.73,
+    "callback": 1.5,
+    "beAfterTp1": 1593.098895194612
+   },
+   "lev": 5,
+   "liq": 1282.4446106316627,
+   "bt": {
+    "n": 39,
+    "winrate": 41.02564102564102,
+    "expR": 0.0609095945547289
+   },
+   "price": 1585.04,
+   "at": "2026-12-25T13:15:34.675Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "XRP|1h|short_rally|0.8265",
    "sym": "XRP",
@@ -89,8 +134,9 @@
    },
    "price": 62.19,
    "at": "2026-12-25T13:00:50.855Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+   "stage": "tp1",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL",
+   "stageAt": "2026-12-25T13:15:36.334Z"
   },
   {
    "key": "BNB|4h|short_rally|472.9",
@@ -539,8 +585,9 @@
    },
    "price": 62.23,
    "at": "2026-12-25T09:45:39.840Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+   "stage": "tp1",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL",
+   "stageAt": "2026-12-25T13:15:36.412Z"
   },
   {
    "key": "ETH|4h|short_rally|1611",
