@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-25T15:45:51.781Z",
+ "updated": "2026-12-25T20:00:53.793Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "XRP|4h|short_rally|0.8182",
+   "sym": "XRP",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.8181504015402657,
+   "entryLo": 0.8162,
+   "entryHi": 0.8201008030805315,
+   "trigger": null,
+   "sl": 0.8318032123221256,
+   "tps": [
+    {
+     "p": 0.8063,
+     "rr": 0.867982551696318
+    },
+    {
+     "p": 0.7949,
+     "rr": 1.7029754467232412
+    },
+    {
+     "p": 0.7801,
+     "rr": 2.787001310442411
+    }
+   ],
+   "conf": 79,
+   "smcOk": 2,
+   "trail": {
+    "activation": 0.8063,
+    "callback": 2.9,
+    "beAfterTp1": 0.8181504015402657
+   },
+   "lev": 6,
+   "liq": 0.9504180497892756,
+   "bt": {
+    "n": 26,
+    "winrate": 42.30769230769231,
+    "expR": 0.022727136322948753
+   },
+   "price": 0.8149,
+   "at": "2026-12-25T20:00:51.638Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
+  {
+   "key": "BTC|4h|short_rally|49700",
+   "sym": "BTC",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 49703.76705373853,
+   "entryLo": 49588,
+   "entryHi": 49819.53410747705,
+   "trigger": null,
+   "sl": 51563.30821495409,
+   "tps": [
+    {
+     "p": 47478,
+     "rr": 1.1969442248234845
+    },
+    {
+     "p": 46493.32,
+     "rr": 1.7264727023519537
+    },
+    {
+     "p": 45917.13,
+     "rr": 2.036328709854015
+    }
+   ],
+   "conf": 79,
+   "smcOk": 2,
+   "trail": {
+    "activation": 47478,
+    "callback": 2.8,
+    "beAfterTp1": 49703.76705373853
+   },
+   "lev": 5,
+   "liq": 59396.00162921754,
+   "bt": {
+    "n": 16,
+    "winrate": 43.75,
+    "expR": 0.2962220425209017
+   },
+   "price": 49471.04,
+   "at": "2026-12-25T20:00:49.391Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "XRP|1h|short_rally|0.8092",
    "sym": "XRP",
