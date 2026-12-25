@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-25T04:30:48.898Z",
+ "updated": "2026-12-25T05:05:40.138Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_rally|61.65",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 61.64789753599764,
+   "entryLo": 61.58,
+   "entryHi": 61.715795071995295,
+   "trigger": null,
+   "sl": 62.7615901439906,
+   "tps": [
+    {
+     "p": 60.69,
+     "rr": 0.8601094495220902
+    },
+    {
+     "p": 60.2,
+     "rr": 1.300087228384292
+    },
+    {
+     "p": 58.89,
+     "rr": 2.476354351464886
+    }
+   ],
+   "conf": 63,
+   "smcOk": 2,
+   "trail": {
+    "activation": 60.69,
+    "callback": 1.3,
+    "beAfterTp1": 61.64789753599764
+   },
+   "lev": 5,
+   "liq": 73.66923755551719,
+   "bt": {
+    "n": 27,
+    "winrate": 44.44444444444444,
+    "expR": 0.18882411869682889
+   },
+   "price": 61.44,
+   "at": "2026-12-25T05:05:38.027Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "BTC|4h|short_rally|49780",
+   "sym": "BTC",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 49776.42,
+   "entryLo": 49588,
+   "entryHi": 49964.84,
+   "trigger": null,
+   "sl": 51583.42910532212,
+   "tps": [
+    {
+     "p": 48287.99,
+     "rr": 0.8236981184080264
+    },
+    {
+     "p": 47478,
+     "rr": 1.2719471048765305
+    },
+    {
+     "p": 46493.32,
+     "rr": 1.8168696495941292
+    }
+   ],
+   "conf": 66,
+   "smcOk": 2,
+   "trail": {
+    "activation": 48287.99,
+    "callback": 2.9,
+    "beAfterTp1": 49776.42
+   },
+   "lev": 5,
+   "liq": 59482.8219,
+   "bt": {
+    "n": 16,
+    "winrate": 43.75,
+    "expR": 0.31733667045942493
+   },
+   "price": 49475.03,
+   "at": "2026-12-25T05:05:33.886Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "BNB|1h|long_breakout|465.9",
    "sym": "BNB",
