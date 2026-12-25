@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-25T08:35:38.671Z",
+ "updated": "2026-12-25T08:50:46.996Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "ETH|1day|short_breakdown|1571",
+   "sym": "ETH",
+   "tf": "1day",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 1571.0441566491195,
+   "entryLo": 1571.0441566491195,
+   "entryHi": 1571.0441566491195,
+   "trigger": 1589.97,
+   "sl": 1665.6733734035226,
+   "tps": [
+    {
+     "p": 1304.55,
+     "rr": 2.8161931989859714
+    },
+    {
+     "p": 1243.2,
+     "rr": 3.464513053087958
+    },
+    {
+     "p": 1192.5272896315068,
+     "rr": 4
+    }
+   ],
+   "conf": 61,
+   "smcOk": 2,
+   "trail": {
+    "activation": 1304.55,
+    "callback": 5,
+    "beAfterTp1": 1571.0441566491195
+   },
+   "lev": 5,
+   "liq": 1877.397767195698,
+   "bt": {
+    "n": 22,
+    "winrate": 45.45454545454545,
+    "expR": 0.13356800202216626
+   },
+   "price": 1590.9,
+   "at": "2026-12-25T08:50:43.846Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
+  {
+   "key": "ETH|4h|long_pullback|1589",
+   "sym": "ETH",
+   "tf": "4h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 1588.7329670276113,
+   "entryLo": 1584.57,
+   "entryHi": 1592.8959340552228,
+   "trigger": null,
+   "sl": 1559.5921978343315,
+   "tps": [
+    {
+     "p": 1634.03,
+     "rr": 1.5544213219613565
+    },
+    {
+     "p": 1665,
+     "rr": 2.617193543057775
+    },
+    {
+     "p": 1691.27,
+     "rr": 3.518679698957125
+    }
+   ],
+   "conf": 68,
+   "smcOk": 1,
+   "trail": {
+    "activation": 1634.03,
+    "callback": 3.1,
+    "beAfterTp1": 1588.7329670276113
+   },
+   "lev": 5,
+   "liq": 1278.930038457227,
+   "bt": {
+    "n": 16,
+    "winrate": 56.25,
+    "expR": 0.1512466520333781
+   },
+   "price": 1590.9,
+   "at": "2026-12-25T08:50:43.369Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "XRP|1h|short_rally|0.8194",
    "sym": "XRP",
