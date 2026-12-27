@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-27T14:15:38.447Z",
+ "updated": "2026-12-27T14:30:54.937Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_breakdown|60.12",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 60.11592609499295,
+   "entryLo": 60.11592609499295,
+   "entryHi": 60.11592609499295,
+   "trigger": 60.2,
+   "sl": 60.815277143776456,
+   "tps": [
+    {
+     "p": 58.65,
+     "rr": 2.096123395457653
+    },
+    {
+     "p": 58.017872948642434,
+     "rr": 3
+    },
+    {
+     "p": 57.31852189985893,
+     "rr": 4
+    }
+   ],
+   "conf": 61,
+   "smcOk": 1,
+   "trail": {
+    "activation": 58.65,
+    "callback": 1,
+    "beAfterTp1": 60.11592609499295
+   },
+   "lev": 5,
+   "liq": 71.83853168351658,
+   "bt": {
+    "n": 12,
+    "winrate": 66.66666666666666,
+    "expR": 0.5356224224468004
+   },
+   "price": 60.51,
+   "at": "2026-12-27T14:30:52.258Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "SOL|1h|short_rally|60.66",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 60.665,
+   "entryLo": 60.6,
+   "entryHi": 60.73,
+   "trigger": null,
+   "sl": 61.04527714377645,
+   "tps": [
+    {
+     "p": 59.92,
+     "rr": 1.9590974955832399
+    },
+    {
+     "p": 58.65,
+     "rr": 5.298767051812407
+    },
+    {
+     "p": 58.38333713734128,
+     "rr": 6
+    }
+   ],
+   "conf": 78,
+   "smcOk": 2,
+   "trail": {
+    "activation": 59.92,
+    "callback": 1,
+    "beAfterTp1": 60.665
+   },
+   "lev": 5,
+   "liq": 72.494675,
+   "bt": {
+    "n": 24,
+    "winrate": 37.5,
+    "expR": 0.12078104797396579
+   },
+   "price": 60.51,
+   "at": "2026-12-27T14:30:52.148Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "SOL|1h|short_rally|60.47",
    "sym": "SOL",
