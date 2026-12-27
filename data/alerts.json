@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-27T08:15:39.147Z",
+ "updated": "2026-12-27T08:25:41.505Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1day|short_breakdown|59.42",
+   "sym": "SOL",
+   "tf": "1day",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 59.42494319374674,
+   "entryLo": 59.42494319374674,
+   "entryHi": 59.42494319374674,
+   "trigger": 60.13,
+   "sl": 62.95022722501304,
+   "tps": [
+    {
+     "p": 52.97,
+     "rr": 1.831042020017917
+    },
+    {
+     "p": 52.37437513121415,
+     "rr": 2
+    },
+    {
+     "p": 48.849091099947856,
+     "rr": 3
+    }
+   ],
+   "conf": 75,
+   "smcOk": 2,
+   "trail": {
+    "activation": 52.97,
+    "callback": 5,
+    "beAfterTp1": 59.42494319374674
+   },
+   "lev": 5,
+   "liq": 71.01280711652736,
+   "bt": {
+    "n": 21,
+    "winrate": 52.38095238095239,
+    "expR": 0.2811970428539385
+   },
+   "price": 60.5,
+   "at": "2026-12-27T08:25:40.325Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "SOL|1h|short_rally|60.65",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 60.647062596688,
+   "entryLo": 60.6,
+   "entryHi": 60.694125193375996,
+   "trigger": null,
+   "sl": 60.97650077350398,
+   "tps": [
+    {
+     "p": 59.92,
+     "rr": 2.206977356768629
+    },
+    {
+     "p": 58.65,
+     "rr": 6.062025403338599
+    },
+    {
+     "p": 58.05,
+     "rr": 7.883307945025199
+    }
+   ],
+   "conf": 68,
+   "smcOk": 2,
+   "trail": {
+    "activation": 59.92,
+    "callback": 0.9,
+    "beAfterTp1": 60.647062596688
+   },
+   "lev": 5,
+   "liq": 72.47323980304216,
+   "bt": {
+    "n": 25,
+    "winrate": 40,
+    "expR": 0.20326909577406346
+   },
+   "price": 60.5,
+   "at": "2026-12-27T08:25:39.646Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
   {
    "key": "SOL|4h|short_rally|60.6",
    "sym": "SOL",
