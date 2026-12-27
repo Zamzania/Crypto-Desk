@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-27T07:40:41.350Z",
+ "updated": "2026-12-27T08:05:34.952Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "ETH|1h|long_breakout|1592",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "long_breakout",
+   "name": "Long saat breakout",
+   "side": 1,
+   "entry": 1591.7216646415618,
+   "entryLo": 1591.7216646415618,
+   "entryHi": 1591.7216646415618,
+   "trigger": 1589.97,
+   "sl": 1582.9633414337534,
+   "tps": [
+    {
+     "p": 1603.64,
+     "rr": 1.3608010432650621
+    },
+    {
+     "p": 1625.73,
+     "rr": 3.8829733216648528
+    },
+    {
+     "p": 1711.08,
+     "rr": 13.627989345269322
+    }
+   ],
+   "conf": 81,
+   "smcOk": 2,
+   "trail": {
+    "activation": 1603.64,
+    "callback": 0.8,
+    "beAfterTp1": 1591.7216646415618
+   },
+   "lev": 6,
+   "liq": 1334.3933288578428,
+   "bt": {
+    "n": 38,
+    "winrate": 39.473684210526315,
+    "expR": 0.05408138258146254
+   },
+   "price": 1589.92,
+   "at": "2026-12-27T08:05:31.378Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
+  {
+   "key": "BTC|4h|short_rally|49680",
+   "sym": "BTC",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 49682.15669978525,
+   "entryLo": 49588,
+   "entryHi": 49776.31339957051,
+   "trigger": null,
+   "sl": 51476.86679914102,
+   "tps": [
+    {
+     "p": 47478,
+     "rr": 1.2281408014455684
+    },
+    {
+     "p": 46493.32,
+     "rr": 1.7767976571424646
+    },
+    {
+     "p": 45917.13,
+     "rr": 2.0978467225078585
+    }
+   ],
+   "conf": 84,
+   "smcOk": 2,
+   "trail": {
+    "activation": 47478,
+    "callback": 2.3,
+    "beAfterTp1": 49682.15669978525
+   },
+   "lev": 6,
+   "liq": 57714.105366250544,
+   "bt": {
+    "n": 16,
+    "winrate": 43.75,
+    "expR": 0.2962220425209017
+   },
+   "price": 49570.27,
+   "at": "2026-12-27T08:05:30.183Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "ETH|4h|long_pullback|1588",
    "sym": "ETH",
