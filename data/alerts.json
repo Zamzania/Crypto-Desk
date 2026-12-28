@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-28T06:45:42.915Z",
+ "updated": "2026-12-28T07:10:54.165Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|4h|short_rally|458.1",
+   "sym": "BNB",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 458.15,
+   "entryLo": 456.3,
+   "entryHi": 460,
+   "trigger": null,
+   "sl": 471.96098247599076,
+   "tps": [
+    {
+     "p": 439.95,
+     "rr": 1.317791839330702
+    },
+    {
+     "p": 436.75,
+     "rr": 1.5494915033888468
+    },
+    {
+     "p": 428.1,
+     "rr": 2.1758046577960197
+    }
+   ],
+   "conf": 84,
+   "smcOk": 3,
+   "trail": {
+    "activation": 439.95,
+    "callback": 2.1,
+    "beAfterTp1": 458.15
+   },
+   "lev": 7,
+   "liq": 521.30925,
+   "bt": {
+    "n": 17,
+    "winrate": 52.94117647058824,
+    "expR": 0.33332672770051586
+   },
+   "price": 455.3,
+   "at": "2026-12-28T07:10:53.888Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
+  {
+   "key": "BTC|4h|short_rally|48270",
+   "sym": "BTC",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 48270.494153505395,
+   "entryLo": 48168,
+   "entryHi": 48372.98830701078,
+   "trigger": null,
+   "sl": 48987.95322804314,
+   "tps": [
+    {
+     "p": 47478,
+     "rr": 1.1045844726627747
+    },
+    {
+     "p": 46493.32,
+     "rr": 2.4770390626816234
+    },
+    {
+     "p": 45917.13,
+     "rr": 3.2801371353783
+    }
+   ],
+   "conf": 83,
+   "smcOk": 1,
+   "trail": {
+    "activation": 47478,
+    "callback": 2.5,
+    "beAfterTp1": 48270.494153505395
+   },
+   "lev": 6,
+   "liq": 56074.22404165544,
+   "bt": {
+    "n": 16,
+    "winrate": 43.75,
+    "expR": 0.2962220425209017
+   },
+   "price": 48100,
+   "at": "2026-12-28T07:10:49.574Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "XRP|1h|short_rally|0.7939",
    "sym": "XRP",
