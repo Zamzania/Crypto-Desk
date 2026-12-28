@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-28T12:05:51.199Z",
+ "updated": "2026-12-28T12:35:46.356Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BTC|4h|short_breakdown|48010",
+   "sym": "BTC",
+   "tf": "4h",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 48011.44904391035,
+   "entryLo": 48011.44904391035,
+   "entryHi": 48011.44904391035,
+   "trigger": 48168,
+   "sl": 48875.056085336204,
+   "tps": [
+    {
+     "p": 46493.32,
+     "rr": 1.7578933138431125
+    },
+    {
+     "p": 45917.13,
+     "rr": 2.4250833347219194
+    },
+    {
+     "p": 44468,
+     "rr": 4.1030803061308285
+    }
+   ],
+   "conf": 80,
+   "smcOk": 1,
+   "trail": {
+    "activation": 46493.32,
+    "callback": 2.4,
+    "beAfterTp1": 48011.44904391035
+   },
+   "lev": 6,
+   "liq": 55773.299972675864,
+   "bt": {
+    "n": 23,
+    "winrate": 52.17391304347826,
+    "expR": 0.17248270588836806
+   },
+   "price": 48299.86,
+   "at": "2026-12-28T12:35:41.827Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "BTC|4h|short_rally|48260",
    "sym": "BTC",
