@@ -1,7 +1,142 @@
 {
- "updated": "2026-12-28T07:20:43.670Z",
+ "updated": "2026-12-28T07:35:47.402Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|4h|short_rally|58.73",
+   "sym": "SOL",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 58.735,
+   "entryLo": 58.58,
+   "entryHi": 58.89,
+   "trigger": null,
+   "sl": 60.43350941052156,
+   "tps": [
+    {
+     "p": 56.84,
+     "rr": 1.1156841335474852
+    },
+    {
+     "p": 56.29,
+     "rr": 1.4394974704610066
+    },
+    {
+     "p": 54.66,
+     "rr": 2.3991624507683458
+    }
+   ],
+   "conf": 80,
+   "smcOk": 3,
+   "trail": {
+    "activation": 56.84,
+    "callback": 2.8,
+    "beAfterTp1": 58.735
+   },
+   "lev": 5,
+   "liq": 70.188325,
+   "bt": {
+    "n": 27,
+    "winrate": 55.55555555555556,
+    "expR": 0.3556132325684449
+   },
+   "price": 58.5,
+   "at": "2026-12-28T07:35:46.165Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "ETH|4h|short_rally|1547",
+   "sym": "ETH",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1546.905,
+   "entryLo": 1541.74,
+   "entryHi": 1552.07,
+   "trigger": null,
+   "sl": 1604.4385420554295,
+   "tps": [
+    {
+     "p": 1497.8,
+     "rr": 0.8535021179938967
+    },
+    {
+     "p": 1451.89,
+     "rr": 1.6514714131186226
+    },
+    {
+     "p": 1431.837915889141,
+     "rr": 2
+    }
+   ],
+   "conf": 61,
+   "smcOk": 1,
+   "trail": {
+    "activation": 1497.8,
+    "callback": 2.8,
+    "beAfterTp1": 1546.905
+   },
+   "lev": 5,
+   "liq": 1848.551475,
+   "bt": {
+    "n": 24,
+    "winrate": 45.83333333333333,
+    "expR": 0.007739468778830444
+   },
+   "price": 1538.82,
+   "at": "2026-12-28T07:35:44.005Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
+  {
+   "key": "ETH|4h|long_pullback|1532",
+   "sym": "ETH",
+   "tf": "4h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 1532.2,
+   "entryLo": 1526.4,
+   "entryHi": 1538,
+   "trigger": null,
+   "sl": 1504.6971869168558,
+   "tps": [
+    {
+     "p": 1584.57,
+     "rr": 1.90416885144364
+    },
+    {
+     "p": 1603.23,
+     "rr": 2.582644902005766
+    },
+    {
+     "p": 1625.73,
+     "rr": 3.4007430337125064
+    }
+   ],
+   "conf": 60,
+   "smcOk": 2,
+   "trail": {
+    "activation": 1584.57,
+    "callback": 2.8,
+    "beAfterTp1": 1532.2
+   },
+   "lev": 5,
+   "liq": 1233.421,
+   "bt": {
+    "n": 16,
+    "winrate": 50,
+    "expR": 0.01394392132463379
+   },
+   "price": 1538.82,
+   "at": "2026-12-28T07:35:43.764Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "SOL|1h|short_rally|58.49",
    "sym": "SOL",
