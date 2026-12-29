@@ -1,7 +1,142 @@
 {
- "updated": "2026-12-29T00:15:43.959Z",
+ "updated": "2026-12-29T00:20:51.745Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "XRP|1h|short_rally|0.779",
+   "sym": "XRP",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 0.77895,
+   "entryLo": 0.7717,
+   "entryHi": 0.7862,
+   "trigger": null,
+   "sl": 0.8033090180344643,
+   "tps": [
+    {
+     "p": 0.7302319639310715,
+     "rr": 2
+    },
+    {
+     "p": 0.7058729458966072,
+     "rr": 3
+    },
+    {
+     "p": 0.6815139278621429,
+     "rr": 4
+    }
+   ],
+   "conf": 66,
+   "smcOk": 2,
+   "trail": {
+    "activation": 0.7302319639310715,
+    "callback": 1.1,
+    "beAfterTp1": 0.77895
+   },
+   "lev": 6,
+   "liq": 0.9048802500000002,
+   "bt": {
+    "n": 4,
+    "winrate": 75,
+    "expR": 0.46209176659712836
+   },
+   "price": 0.7701,
+   "at": "2026-12-29T00:20:50.718Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP"
+  },
+  {
+   "key": "ETH|1h|long_pullback|1543",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 1542.545,
+   "entryLo": 1514.97,
+   "entryHi": 1570.12,
+   "trigger": null,
+   "sl": 1505.2972961228404,
+   "tps": [
+    {
+     "p": 1604.13,
+     "rr": 1.6533905070525443
+    },
+    {
+     "p": 1618,
+     "rr": 2.0257624536762124
+    },
+    {
+     "p": 1654.288111631479,
+     "rr": 3
+    }
+   ],
+   "conf": 85,
+   "smcOk": 4,
+   "trail": {
+    "activation": 1604.13,
+    "callback": 1.3,
+    "beAfterTp1": 1542.545
+   },
+   "lev": 6,
+   "liq": 1293.1668916666667,
+   "bt": {
+    "n": 7,
+    "winrate": 42.857142857142854,
+    "expR": -0.30976745061979855
+   },
+   "price": 1572.64,
+   "at": "2026-12-29T00:20:50.202Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
+  {
+   "key": "BTC|1h|long_pullback|48810",
+   "sym": "BTC",
+   "tf": "1h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 48812,
+   "entryLo": 48666.7,
+   "entryHi": 48957.3,
+   "trigger": null,
+   "sl": 48394.68860693932,
+   "tps": [
+    {
+     "p": 49974.9,
+     "rr": 2.786648098608019
+    },
+    {
+     "p": 50710.4,
+     "rr": 4.549120947972707
+    },
+    {
+     "p": 50898.55696530339,
+     "rr": 5
+    }
+   ],
+   "conf": 65,
+   "smcOk": 3,
+   "trail": {
+    "activation": 49974.9,
+    "callback": 1.1,
+    "beAfterTp1": 48812
+   },
+   "lev": 6,
+   "liq": 40920.72666666667,
+   "bt": {
+    "n": 7,
+    "winrate": 57.14285714285714,
+    "expR": 0.04920061422847222
+   },
+   "price": 48969.5,
+   "at": "2026-12-29T00:20:49.493Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "SOL|1day|short_rally|60.54",
    "sym": "SOL",
