@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-30T04:05:38.264Z",
+ "updated": "2026-12-30T05:10:44.439Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_breakdown|59.06",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 59.056240984232595,
+   "entryLo": 59.056240984232595,
+   "entryHi": 59.056240984232595,
+   "trigger": 59.15,
+   "sl": 59.79159630912776,
+   "tps": [
+    {
+     "p": 58.05,
+     "rr": 1.3683738325768544
+    },
+    {
+     "p": 57.4,
+     "rr": 2.252300252899796
+    },
+    {
+     "p": 56.850175009547094,
+     "rr": 3
+    }
+   ],
+   "conf": 78,
+   "smcOk": 1,
+   "trail": {
+    "activation": 58.05,
+    "callback": 1.2,
+    "beAfterTp1": 59.056240984232595
+   },
+   "lev": 6,
+   "liq": 68.60366661001687,
+   "bt": {
+    "n": 11,
+    "winrate": 72.72727272727273,
+    "expR": 0.6822248275007766
+   },
+   "price": 59.56,
+   "at": "2026-12-30T05:10:42.250Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "ETH|4h|long_pullback|1530",
+   "sym": "ETH",
+   "tf": "4h",
+   "setup": "long_pullback",
+   "name": "Long di area support",
+   "side": 1,
+   "entry": 1530.3049999999998,
+   "entryLo": 1508.54,
+   "entryHi": 1552.07,
+   "trigger": null,
+   "sl": 1454.4452641143835,
+   "tps": [
+    {
+     "p": 1603.23,
+     "rr": 0.9613136553752141
+    },
+    {
+     "p": 1625.73,
+     "rr": 1.2579136861731883
+    },
+    {
+     "p": 1648.35,
+     "rr": 1.5560955838020836
+    }
+   ],
+   "conf": 65,
+   "smcOk": 3,
+   "trail": {
+    "activation": 1603.23,
+    "callback": 2.5,
+    "beAfterTp1": 1530.3049999999998
+   },
+   "lev": 6,
+   "liq": 1282.9056916666666,
+   "bt": {
+    "n": 17,
+    "winrate": 47.05882352941176,
+    "expR": 0.014590943606840281
+   },
+   "price": 1555.04,
+   "at": "2026-12-30T05:10:39.559Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "BNB|1h|short_rally|460.1",
    "sym": "BNB",
