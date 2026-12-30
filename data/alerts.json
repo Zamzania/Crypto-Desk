@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-30T11:25:39.814Z",
+ "updated": "2026-12-30T12:00:57.431Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_rally|60.64",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 60.64,
+   "entryLo": 60.36,
+   "entryHi": 60.92,
+   "trigger": null,
+   "sl": 61.82129107018696,
+   "tps": [
+    {
+     "p": 58.89,
+     "rr": 1.4814299745134232
+    },
+    {
+     "p": 58.277417859626084,
+     "rr": 2
+    },
+    {
+     "p": 57.096126789439126,
+     "rr": 3
+    }
+   ],
+   "conf": 80,
+   "smcOk": 2,
+   "trail": {
+    "activation": 58.89,
+    "callback": 1.2,
+    "beAfterTp1": 60.64
+   },
+   "lev": 6,
+   "liq": 70.44346666666668,
+   "bt": {
+    "n": 23,
+    "winrate": 39.130434782608695,
+    "expR": 0.17067289719514536
+   },
+   "price": 60.34,
+   "at": "2026-12-30T12:00:55.721Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "BTC|4h|short_rally|48770",
+   "sym": "BTC",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 48774.52140928217,
+   "entryLo": 48688,
+   "entryHi": 48861.04281856433,
+   "trigger": null,
+   "sl": 50080.045637128664,
+   "tps": [
+    {
+     "p": 47676.34,
+     "rr": 0.8411804130924943
+    },
+    {
+     "p": 46493.32,
+     "rr": 1.7473451358655276
+    },
+    {
+     "p": 45917.13,
+     "rr": 2.188692747583502
+    }
+   ],
+   "conf": 79,
+   "smcOk": 2,
+   "trail": {
+    "activation": 47676.34,
+    "callback": 2.1,
+    "beAfterTp1": 48774.52140928217
+   },
+   "lev": 6,
+   "liq": 56659.7357037828,
+   "bt": {
+    "n": 18,
+    "winrate": 38.88888888888889,
+    "expR": 0.2085235370574769
+   },
+   "price": 48631.81,
+   "at": "2026-12-30T12:00:52.257Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "BTC|1h|long_breakout|48810",
    "sym": "BTC",
