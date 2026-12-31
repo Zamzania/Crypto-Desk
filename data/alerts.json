@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-31T19:20:56.258Z",
+ "updated": "2026-12-31T20:10:55.791Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "ETH|1h|long_breakout|1595",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "long_breakout",
+   "name": "Long saat breakout",
+   "side": 1,
+   "entry": 1595.0296819039168,
+   "entryLo": 1595.0296819039168,
+   "entryHi": 1595.0296819039168,
+   "trigger": 1592,
+   "sl": 1576.4886928603123,
+   "tps": [
+    {
+     "p": 1617.99,
+     "rr": 1.2383545474346325
+    },
+    {
+     "p": 1652.16,
+     "rr": 3.081298304083188
+    },
+    {
+     "p": 1669.1936380783345,
+     "rr": 4
+    }
+   ],
+   "conf": 63,
+   "smcOk": 2,
+   "trail": {
+    "activation": 1617.99,
+    "callback": 1.4,
+    "beAfterTp1": 1595.0296819039168
+   },
+   "lev": 6,
+   "liq": 1337.166549996117,
+   "bt": {
+    "n": 11,
+    "winrate": 27.27272727272727,
+    "expR": -0.38581815259406665
+   },
+   "price": 1587.1,
+   "at": "2026-12-31T20:10:52.169Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "SOL|1h|short_rally|60.16",
    "sym": "SOL",
