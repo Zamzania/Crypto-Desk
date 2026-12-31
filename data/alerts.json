@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-31T15:20:51.936Z",
+ "updated": "2026-12-31T15:40:52.096Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "SOL|1h|short_rally|60.63",
+   "sym": "SOL",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 60.625,
+   "entryLo": 60.33,
+   "entryHi": 60.92,
+   "trigger": null,
+   "sl": 61.965987041199206,
+   "tps": [
+    {
+     "p": 58.89,
+     "rr": 1.293823092017682
+    },
+    {
+     "p": 57.94302591760159,
+     "rr": 2
+    },
+    {
+     "p": 56.60203887640238,
+     "rr": 3
+    }
+   ],
+   "conf": 77,
+   "smcOk": 3,
+   "trail": {
+    "activation": 58.89,
+    "callback": 1.9,
+    "beAfterTp1": 60.625
+   },
+   "lev": 6,
+   "liq": 70.42604166666668,
+   "bt": {
+    "n": 25,
+    "winrate": 36,
+    "expR": 0.06523176742984754
+   },
+   "price": 60.23,
+   "at": "2026-12-31T15:40:50.549Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=solana&s=SOL"
+  },
+  {
+   "key": "ETH|4h|long_breakout|1641",
+   "sym": "ETH",
+   "tf": "4h",
+   "setup": "long_breakout",
+   "name": "Long saat breakout",
+   "side": 1,
+   "entry": 1640.537524870725,
+   "entryLo": 1640.537524870725,
+   "entryHi": 1640.537524870725,
+   "trigger": 1634.62,
+   "sl": 1603.5392817347806,
+   "tps": [
+    {
+     "p": 1691.27,
+     "rr": 1.3712130855204694
+    },
+    {
+     "p": 1711.08,
+     "rr": 1.9066439146874408
+    },
+    {
+     "p": 1714.534011142614,
+     "rr": 2
+    }
+   ],
+   "conf": 62,
+   "smcOk": 3,
+   "trail": {
+    "activation": 1691.27,
+    "callback": 2.7,
+    "beAfterTp1": 1640.537524870725
+   },
+   "lev": 6,
+   "liq": 1375.3172916832912,
+   "bt": {
+    "n": 11,
+    "winrate": 45.45454545454545,
+    "expR": 0.03879122767802213
+   },
+   "price": 1621.12,
+   "at": "2026-12-31T15:40:48.545Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "XRP|1h|short_rally|0.7576",
    "sym": "XRP",
