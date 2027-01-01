@@ -1,7 +1,52 @@
 {
- "updated": "2027-01-01T22:50:38.039Z",
+ "updated": "2027-01-01T23:10:35.809Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BTC|4h|short_rally|47570",
+   "sym": "BTC",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 47572.73,
+   "entryLo": 47442.16,
+   "entryHi": 47703.3,
+   "trigger": null,
+   "sl": 48343.22610842181,
+   "tps": [
+    {
+     "p": 46493.32,
+     "rr": 1.4009285552537534
+    },
+    {
+     "p": 45917.13,
+     "rr": 2.148745440637121
+    },
+    {
+     "p": 44468,
+     "rr": 4.029520676437106
+    }
+   ],
+   "conf": 78,
+   "smcOk": 1,
+   "trail": {
+    "activation": 46493.32,
+    "callback": 2.7,
+    "beAfterTp1": 47572.73
+   },
+   "lev": 6,
+   "liq": 55263.65468333335,
+   "bt": {
+    "n": 18,
+    "winrate": 38.88888888888889,
+    "expR": 0.14657044385489776
+   },
+   "price": 47303.91,
+   "at": "2027-01-01T23:10:31.736Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=bitcoin&s=BTC"
+  },
   {
    "key": "BNB|4h|short_rally|452.5",
    "sym": "BNB",
