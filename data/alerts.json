@@ -1,52 +1,7 @@
 {
- "updated": "2027-01-01T14:40:39.789Z",
+ "updated": "2027-01-01T14:45:38.626Z",
  "minConf": 60,
  "active": [
-  {
-   "key": "ETH|1h|long_breakout|1620",
-   "sym": "ETH",
-   "tf": "1h",
-   "setup": "long_breakout",
-   "name": "Long saat breakout",
-   "side": 1,
-   "entry": 1620.436251447818,
-   "entryLo": 1620.436251447818,
-   "entryHi": 1620.436251447818,
-   "trigger": 1617.99,
-   "sl": 1601.9765570706827,
-   "tps": [
-    {
-     "p": 1652.16,
-     "rr": 1.71854137474107
-    },
-    {
-     "p": 1657.3556402020886,
-     "rr": 2
-    },
-    {
-     "p": 1675.8153345792239,
-     "rr": 3
-    }
-   ],
-   "conf": 61,
-   "smcOk": 1,
-   "trail": {
-    "activation": 1652.16,
-    "callback": 1.1,
-    "beAfterTp1": 1620.436251447818
-   },
-   "lev": 6,
-   "liq": 1358.4657241304208,
-   "bt": {
-    "n": 11,
-    "winrate": 36.36363636363637,
-    "expR": -0.27775854320820464
-   },
-   "price": 1608.36,
-   "at": "2027-01-01T14:40:36.352Z",
-   "stage": "open",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
-  },
   {
    "key": "XRP|1h|short_rally|0.7601",
    "sym": "XRP",
@@ -3800,6 +3755,52 @@
  ],
  "history": [
   {
+   "key": "ETH|1h|long_breakout|1620",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "long_breakout",
+   "name": "Long saat breakout",
+   "side": 1,
+   "entry": 1620.436251447818,
+   "entryLo": 1620.436251447818,
+   "entryHi": 1620.436251447818,
+   "trigger": 1617.99,
+   "sl": 1601.9765570706827,
+   "tps": [
+    {
+     "p": 1652.16,
+     "rr": 1.71854137474107
+    },
+    {
+     "p": 1657.3556402020886,
+     "rr": 2
+    },
+    {
+     "p": 1675.8153345792239,
+     "rr": 3
+    }
+   ],
+   "conf": 61,
+   "smcOk": 1,
+   "trail": {
+    "activation": 1652.16,
+    "callback": 1.1,
+    "beAfterTp1": 1620.436251447818
+   },
+   "lev": 6,
+   "liq": 1358.4657241304208,
+   "bt": {
+    "n": 11,
+    "winrate": 36.36363636363637,
+    "expR": -0.27775854320820464
+   },
+   "price": 1608.36,
+   "at": "2027-01-01T14:40:36.352Z",
+   "stage": "sl",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH",
+   "stageAt": "2027-01-01T14:45:33.555Z"
+  },
+  {
    "key": "BTC|4h|short_rally|50640",
    "sym": "BTC",
    "tf": "4h",
@@ -6512,52 +6513,6 @@
    "stage": "sl",
    "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP",
    "stageAt": "2026-12-31T00:31:00.340Z"
-  },
-  {
-   "key": "XRP|1h|short_rally|0.7489",
-   "sym": "XRP",
-   "tf": "1h",
-   "setup": "short_rally",
-   "name": "Short di area resistance",
-   "side": -1,
-   "entry": 0.7489384381578997,
-   "entryLo": 0.7483,
-   "entryHi": 0.7495768763157995,
-   "trigger": null,
-   "sl": 0.7623537526315991,
-   "tps": [
-    {
-     "p": 0.7372,
-     "rr": 0.8750028320925979
-    },
-    {
-     "p": 0.7152,
-     "rr": 2.5149196631986346
-    },
-    {
-     "p": 0.6461,
-     "rr": 7.665749346354405
-    }
-   ],
-   "conf": 68,
-   "smcOk": 1,
-   "trail": {
-    "activation": 0.7372,
-    "callback": 1,
-    "beAfterTp1": 0.7489384381578997
-   },
-   "lev": 6,
-   "liq": 0.870016818993427,
-   "bt": {
-    "n": 24,
-    "winrate": 50,
-    "expR": 0.10764281988566832
-   },
-   "price": 0.7476,
-   "at": "2026-12-29T21:00:55.399Z",
-   "stage": "sl",
-   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ripple&s=XRP",
-   "stageAt": "2026-12-31T00:31:00.330Z"
   }
  ]
 }
