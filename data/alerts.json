@@ -1,7 +1,97 @@
 {
- "updated": "2027-01-02T15:30:46.798Z",
+ "updated": "2027-01-02T15:35:35.783Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "BNB|1h|short_rally|445.4",
+   "sym": "BNB",
+   "tf": "1h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 445.35,
+   "entryLo": 442.7,
+   "entryHi": 448,
+   "trigger": null,
+   "sl": 458.08826878919837,
+   "tps": [
+    {
+     "p": 416.11,
+     "rr": 2.295445361052094
+    },
+    {
+     "p": 398.65,
+     "rr": 3.6661182750045436
+    },
+    {
+     "p": 394.39692484320665,
+     "rr": 4
+    }
+   ],
+   "conf": 85,
+   "smcOk": 2,
+   "trail": {
+    "activation": 416.11,
+    "callback": 1.1,
+    "beAfterTp1": 445.35
+   },
+   "lev": 7,
+   "liq": 506.7446785714286,
+   "bt": {
+    "n": 21,
+    "winrate": 57.14285714285714,
+    "expR": 0.14596557241759647
+   },
+   "price": 442.1,
+   "at": "2027-01-02T15:35:35.042Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=binancecoin&s=BNB"
+  },
+  {
+   "key": "ETH|4h|short_rally|1491",
+   "sym": "ETH",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1490.62,
+   "entryLo": 1483.44,
+   "entryHi": 1497.8,
+   "trigger": null,
+   "sl": 1568.0383067770044,
+   "tps": [
+    {
+     "p": 1422.93,
+     "rr": 0.8743410030262467
+    },
+    {
+     "p": 1415.08,
+     "rr": 0.9757382090205764
+    },
+    {
+     "p": 1351.2,
+     "rr": 1.800866045825373
+    }
+   ],
+   "conf": 63,
+   "smcOk": 2,
+   "trail": {
+    "activation": 1422.93,
+    "callback": 3.2,
+    "beAfterTp1": 1490.62
+   },
+   "lev": 5,
+   "liq": 1781.2909,
+   "bt": {
+    "n": 24,
+    "winrate": 45.83333333333333,
+    "expR": 0.007739468778830444
+   },
+   "price": 1480.08,
+   "at": "2027-01-02T15:35:30.685Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "SOL|1h|short_rally|57.11",
    "sym": "SOL",
