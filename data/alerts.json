@@ -1,7 +1,52 @@
 {
- "updated": "2027-01-02T17:25:31.870Z",
+ "updated": "2027-01-02T17:40:37.730Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "ETH|1h|short_breakdown|1493",
+   "sym": "ETH",
+   "tf": "1h",
+   "setup": "short_breakdown",
+   "name": "Short saat breakdown",
+   "side": -1,
+   "entry": 1492.6942111508345,
+   "entryLo": 1492.6942111508345,
+   "entryHi": 1492.6942111508345,
+   "trigger": 1496,
+   "sl": 1515.6767081843711,
+   "tps": [
+    {
+     "p": 1470,
+     "rr": 0.9874562854383692
+    },
+    {
+     "p": 1462.11,
+     "rr": 1.3307610181002205
+    },
+    {
+     "p": 1446.31,
+     "rr": 2.0182407108831315
+    }
+   ],
+   "conf": 69,
+   "smcOk": 1,
+   "trail": {
+    "activation": 1470,
+    "callback": 1.7,
+    "beAfterTp1": 1492.6942111508345
+   },
+   "lev": 5,
+   "liq": 1783.7695823252473,
+   "bt": {
+    "n": 14,
+    "winrate": 42.857142857142854,
+    "expR": 0.1312793979869595
+   },
+   "price": 1504.17,
+   "at": "2027-01-02T17:40:33.104Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "SOL|1h|short_breakdown|56.7",
    "sym": "SOL",
