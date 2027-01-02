@@ -1,7 +1,52 @@
 {
- "updated": "2027-01-02T01:40:48.866Z",
+ "updated": "2027-01-02T05:30:48.504Z",
  "minConf": 60,
  "active": [
+  {
+   "key": "ETH|4h|short_rally|1538",
+   "sym": "ETH",
+   "tf": "4h",
+   "setup": "short_rally",
+   "name": "Short di area resistance",
+   "side": -1,
+   "entry": 1538.185,
+   "entryLo": 1524.3,
+   "entryHi": 1552.07,
+   "trigger": null,
+   "sl": 1605.3487167354608,
+   "tps": [
+    {
+     "p": 1451.89,
+     "rr": 1.2848455117499193
+    },
+    {
+     "p": 1422.93,
+     "rr": 1.7160307023203787
+    },
+    {
+     "p": 1403.8575665290782,
+     "rr": 2
+    }
+   ],
+   "conf": 69,
+   "smcOk": 3,
+   "trail": {
+    "activation": 1451.89,
+    "callback": 3,
+    "beAfterTp1": 1538.185
+   },
+   "lev": 6,
+   "liq": 1786.8582416666668,
+   "bt": {
+    "n": 24,
+    "winrate": 45.83333333333333,
+    "expR": 0.007739468778830444
+   },
+   "price": 1522.39,
+   "at": "2027-01-02T05:30:43.626Z",
+   "stage": "open",
+   "url": "https://zamzania.github.io/Crypto-Desk/coin.html?id=ethereum&s=ETH"
+  },
   {
    "key": "SOL|1h|short_breakdown|57.66",
    "sym": "SOL",
